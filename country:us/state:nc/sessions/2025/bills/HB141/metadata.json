@@ -534,7 +534,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Edition 1 Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN141v1.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH30065-NEf-44",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/547/0/DRH30065-NEf-44",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

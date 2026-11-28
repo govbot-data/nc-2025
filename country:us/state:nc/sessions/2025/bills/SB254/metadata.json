@@ -711,7 +711,119 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Edition 2 Incarceration",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/Senate/PDF/SIN254v2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Vetoed 07/02/2025 Veto Document",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7262/0/S254-Bill-NBC-16788",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Report Adopted PCCS45427-RQ-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7087/0/S254-PCCS45427-RQ-2",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7038/0/S254-PCCS45427-RQ-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Report Adopted Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7087/1/S254-CR-NBC-16754",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Com Reported PCCS45427-RQ-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7042/0/S254-PCCS45427-RQ-2",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7034/0/S254-PCCS45427-RQ-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7042/1/S254-CR-NBC-16738",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7034/1/S254-CR-NBC-16733",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS35305-RQ-19",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6534/0/S254-PCS35305-RQ-19",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS35256-CE-5",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3455/0/S254-PCS35256-CE-5",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRS15097-ML-100",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1420/0/DRS15097-ML-100",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

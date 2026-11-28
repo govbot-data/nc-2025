@@ -1105,7 +1105,42 @@
       "classification": ""
     },
     {
-      "note": "A1: ATQ-56-V-3",
+      "note": "Adopted Amendment A1: ATQ-56-V-3",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6243/0/H402-ATQ-56-V-3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Vetoed 06/27/2025 Veto Document",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7203/0/H402-Bill-NBC-16786",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Tabled A2 ATQ-52-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6249/0/H402-ATQ-52-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ATQ-56-V-3",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6243/0/H402-ATQ-56-V-3",
@@ -1114,9 +1149,52 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS40579-TQ-26",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6109/0/H402-PCS40579-TQ-26",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Failed A1 ATQ-17-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4748/0/H402-ATQ-17-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS40523-TQ-10",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4594/0/H402-PCS40523-TQ-10",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH30168-TQ-11",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1667/0/DRH30168-TQ-11",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

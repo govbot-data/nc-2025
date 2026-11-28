@@ -549,7 +549,42 @@
       "classification": ""
     },
     {
-      "note": "A1: ACC-23-V-4",
+      "note": "Adopted Amendment A1: ACC-23-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7022/0/H1003-ACC-23-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ACC-8-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5627/0/H1003-ACC-8-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Concurred In S Amend SA1 Amendment",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7107/0/H1003-A-NBC-16758",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ACC-23-V-4",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7022/0/H1003-ACC-23-V-4",
@@ -560,7 +595,7 @@
       "classification": ""
     },
     {
-      "note": "A1: ACC-8-V-2",
+      "note": "Amend Adopted A1 ACC-8-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5627/0/H1003-ACC-8-V-2",
@@ -569,9 +604,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10497-CC-7",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5386/0/H1003-PCS10497-CC-7",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH10442-NB-145B",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4370/0/DRH10442-NB-145B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

@@ -420,7 +420,31 @@
       "classification": ""
     },
     {
-      "note": "A1: AST-58-V-3",
+      "note": "Adopted Amendment A1: AST-58-V-3",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10144/0/S801-AST-58-V-3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Edition 2 Incarceration",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/Senate/PDF/SIN801v2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 AST-58-V-3",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10144/0/S801-AST-58-V-3",
@@ -429,9 +453,41 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS45594-STf-28",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9922/0/S801-PCS45594-STf-28",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS45592-CNf-20",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9824/0/S801-PCS45592-CNf-20",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRS15377-LRa-157B",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7758/0/DRS15377-LRa-157B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

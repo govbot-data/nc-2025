@@ -527,7 +527,31 @@
       "classification": ""
     },
     {
-      "note": "A1: ASVF-73-V-1",
+      "note": "Adopted Amendment A1: ASVF-73-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10102/0/H332-ASVF-73-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Edition 2 Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN332v2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ASVF-73-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10102/0/H332-ASVF-73-V-1",
@@ -536,9 +560,41 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10671-SVxfr-49",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9854/0/H332-PCS10671-SVxfr-49",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS30446-SVxfr-17",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5871/0/H332-PCS30446-SVxfr-17",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH10145-MCf-14",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1396/0/DRH10145-MCf-14",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

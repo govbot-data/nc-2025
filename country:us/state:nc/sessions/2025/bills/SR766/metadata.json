@@ -171,7 +171,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ALG-13-V-1",
+      "note": "Adopted Amendment A1: ALG-13-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7121/0/S766-ALG-13-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ALG-13-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7121/0/S766-ALG-13-V-1",
@@ -180,9 +193,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRSR15331-LG-175",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5759/0/DRSR15331-LG-175",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

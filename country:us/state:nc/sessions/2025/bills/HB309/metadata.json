@@ -623,7 +623,76 @@
       "classification": ""
     },
     {
-      "note": "A1: Amendment",
+      "note": "Adopted Amendment A1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6119/0/H309-A-NBC-16213",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Conf Report Adopted PCCS40607-ST-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7165/0/H309-PCCS40607-ST-2",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7128/0/H309-PCCS40607-ST-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Report Adopted Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7165/1/H309-CR-NBC-16783",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Com Reported PCCS40607-ST-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7169/0/H309-PCCS40607-ST-2",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7125/0/H309-PCCS40607-ST-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7169/1/H309-CR-NBC-16769",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7125/1/H309-CR-NBC-16762",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Amend Adopted A1 Amendment",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6119/0/H309-A-NBC-16213",
@@ -632,9 +701,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS30452-CI-33",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6007/0/H309-PCS30452-CI-33",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH10107-BG-3A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1282/0/DRH10107-BG-3A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

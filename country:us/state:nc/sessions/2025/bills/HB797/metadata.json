@@ -373,7 +373,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ACJ-3-V-4",
+      "note": "Adopted Amendment A1: ACJ-3-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5220/0/H797-ACJ-3-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ACJ-3-V-4",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5220/0/H797-ACJ-3-V-4",
@@ -382,9 +395,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRH40420-NN-59",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3827/0/DRH40420-NN-59",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

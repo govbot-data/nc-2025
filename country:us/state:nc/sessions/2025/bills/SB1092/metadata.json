@@ -315,7 +315,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ATC-49-V-1",
+      "note": "Adopted Amendment A1: ATC-49-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10284/0/S1092-ATC-49-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ATC-49-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10284/0/S1092-ATC-49-V-1",
@@ -324,9 +337,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRS35483-BX-16",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10260/0/DRS35483-BX-16",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

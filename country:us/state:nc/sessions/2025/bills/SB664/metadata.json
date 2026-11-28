@@ -633,7 +633,42 @@
       "classification": ""
     },
     {
-      "note": "A1: ATQ-95-V-5",
+      "note": "Adopted Amendment A1: ATQ-95-V-5",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7083/0/S664-ATQ-95-V-5",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A2: atg-19-v-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4211/0/S664-atg-19-v-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: AMC-18-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4232/0/S664-AMC-18-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ATQ-95-V-5",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7083/0/S664-ATQ-95-V-5",
@@ -644,7 +679,29 @@
       "classification": ""
     },
     {
-      "note": "A2: atg-19-v-2",
+      "note": "Reptd Fav Com Sub 2 PCS35313-TQ-42",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6895/0/S664-PCS35313-TQ-42",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS35298-CN-11",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6208/0/S664-PCS35298-CN-11",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A2 atg-19-v-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4211/0/S664-atg-19-v-2",
@@ -655,7 +712,7 @@
       "classification": ""
     },
     {
-      "note": "A1: AMC-18-V-2",
+      "note": "Amend Adopted A1 AMC-18-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4232/0/S664-AMC-18-V-2",
@@ -664,9 +721,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS15312-TG-11",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3970/0/S664-PCS15312-TG-11",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRS15267-MC-149",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/2570/0/DRS15267-MC-149",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

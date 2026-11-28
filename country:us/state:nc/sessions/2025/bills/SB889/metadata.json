@@ -611,7 +611,53 @@
       "classification": ""
     },
     {
-      "note": "A2: ABAF-35-V-8",
+      "note": "Adopted Amendment A2: ABAF-35-V-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8912/0/S889-ABAF-35-V-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Edition 1 Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/Senate/PDF/SFN889v1.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment Withdrawn A3 ABAFA-36-V-3",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8911/0/S889-ABAFA-36-V-3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Failed A1 ABAA-37-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8904/0/S889-ABAA-37-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A2 ABAF-35-V-8",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8912/0/S889-ABAF-35-V-8",
@@ -620,9 +666,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRS35397-NIf-157D",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8095/0/DRS35397-NIf-157D",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

@@ -370,7 +370,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ATG-34-V-3",
+      "note": "Adopted Amendment A1: ATG-34-V-3",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5695/0/H616-ATG-34-V-3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ATG-34-V-3",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5695/0/H616-ATG-34-V-3",
@@ -379,9 +392,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10471-TG-15",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4968/0/H616-PCS10471-TG-15",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH40361-NIf-76",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3248/0/DRH40361-NIf-76",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

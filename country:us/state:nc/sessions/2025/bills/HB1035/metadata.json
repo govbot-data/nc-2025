@@ -488,7 +488,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ABKE-21-V-5",
+      "note": "Adopted Amendment A1: ABKE-21-V-5",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9713/0/H1035-ABKE-21-V-5",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ABKE-21-V-5",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9713/0/H1035-ABKE-21-V-5",
@@ -497,9 +510,41 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS30622-BKe-15",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9587/0/H1035-PCS30622-BKe-15",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS30603-CHe-25",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/8906/0/H1035-PCS30603-CHe-25",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH40648-NTe-1A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7814/0/DRH40648-NTe-1A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

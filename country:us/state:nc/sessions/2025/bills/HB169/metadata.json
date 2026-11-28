@@ -8,8 +8,8 @@
   ],
   "subject": [
     "AUTHORITIES; CITY COUNCILS; CORPORATIONS",
-    "NONPROFIT; COUNTIES; COUNTY COMMISSIONERS; HOTELS & MOTELS; LOCAL; LOCAL GOVERNMENT; MUNICIPALITIES; RELIGION & RELIGIOUS INSTITUTIONS; SAFETY; TAXATION; TAXES",
-    "OCCUPANCY; TERM LENGTHS & LIMITS; TRAVEL & TOURISM; BRUNSWICK COUNTY; HAYWOOD COUNTY; CHEROKEE COUNTY; TOURISM DEVELOPMENT AUTHORITIES; MURPHY; ANDREWS; LELAND"
+    "NONPROFIT; COUNTIES; COUNTY COMMISSIONERS; HOTELS & MOTELS; LOCAL; LOCAL GOVERNMENT; MUNICIPALITIES; RATIFIED; RELIGION & RELIGIOUS INSTITUTIONS; SAFETY; TAXATION; TAXES",
+    "OCCUPANCY; TERM LENGTHS & LIMITS; TRAVEL & TOURISM; BRUNSWICK COUNTY; HAYWOOD COUNTY; CHEROKEE COUNTY; CHAPTERED; TOURISM DEVELOPMENT AUTHORITIES; MURPHY; ANDREWS; LELAND"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -19,6 +19,70 @@
     }
   ],
   "actions": [
+    {
+      "description": "Ch. SL 2026-64",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Ratified",
+      "date": "2026-11-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Ordered Enrolled",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Concurred In S Com Sub",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Added to Calendar",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Withdrawn From Com",
+      "date": "2026-11-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
     {
       "description": "Re-ref Com On Rules, Calendar, and Operations of the House",
       "date": "2026-07-02",
@@ -422,9 +486,76 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Ratified",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H169v5.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SL 2026-64",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H169v6.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Edition 2 Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN169v2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10683-BAxf-39",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9919/0/H169-PCS10683-BAxf-39",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10512-SVxfr-3",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5870/0/H169-PCS10512-SVxfr-3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH30059-MCf-67",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/656/0/DRH30059-MCf-67",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -440,7 +571,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:57:29Z",
+    "logs_latest_update": "2026-11-28T16:33:15Z",
     "text_extraction_latest_update": "2026-07-21T22:01:57.787891Z"
   }
 }

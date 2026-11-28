@@ -7,7 +7,7 @@
     "bill"
   ],
   "subject": [
-    "BOARDS; CHARTERS; CITY COUNCILS; COUNTIES; COUNTY COMMISSIONERS; EDUCATION; EDUCATION BOARDS; ELECTIONS; ELEMENTARY EDUCATION; KINDERGARTEN; LOCAL; LOCAL GOVERNMENT; MAYORS; MUNICIPALITIES; POLITICAL PARTIES; PUBLIC OFFICIALS; RATIFIED; REFERENDUM & INITIATIVE; SECONDARY EDUCATION; SESSION LAWS; TERM LENGTHS & LIMITS; UNION COUNTY; PITT COUNTY; MONROE; PAMLICO COUNTY; CURRITUCK COUNTY; MINNESOTT BEACH; CHAPTERED; ORIENTAL; CABARRUS COUNTY; GRANTSBORO; VACANCIES; SIMPSON; VANDEMERE; ALLIANCE; ARAPAHOE; BAYBORO; MESIC; STONEWALL"
+    "BOARDS; CHARTERS; CITY COUNCILS; COUNTIES; COUNTY COMMISSIONERS; EDUCATION; EDUCATION BOARDS; ELECTIONS; ELEMENTARY EDUCATION; KINDERGARTEN; LOCAL; LOCAL GOVERNMENT; MAYORS; MUNICIPALITIES; POLITICAL PARTIES; PUBLIC OFFICIALS; RATIFIED; REFERENDUM & INITIATIVE; SECONDARY EDUCATION; SESSION LAWS; TERM LENGTHS & LIMITS; UNION COUNTY; PITT COUNTY; MONROE; PAMLICO COUNTY; CURRITUCK COUNTY; MINNESOTT BEACH; ORIENTAL; CABARRUS COUNTY; GRANTSBORO; VACANCIES; SIMPSON; VANDEMERE; ALLIANCE; ARAPAHOE; BAYBORO; MESIC; STONEWALL"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -546,7 +546,31 @@
       "classification": ""
     },
     {
-      "note": "A1: ACHE-6-V-10",
+      "note": "Adopted Amendment A1: ACHE-6-V-10",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6631/0/H3-ACHE-6-V-10",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Tabled A2 ACHE-5-V-5",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6628/0/H3-ACHE-5-V-5",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ACHE-6-V-10",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6631/0/H3-ACHE-6-V-10",
@@ -555,9 +579,41 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS40586-CMe-18",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6317/0/H3-PCS40586-CMe-18",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10108-CMe-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1177/0/H3-PCS10108-CMe-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH10010-NM-10A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/41/0/DRH10010-NM-10A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

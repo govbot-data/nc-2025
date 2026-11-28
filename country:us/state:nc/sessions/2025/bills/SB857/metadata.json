@@ -471,7 +471,31 @@
       "classification": ""
     },
     {
-      "note": "A2: AMU-56-V-1",
+      "note": "Adopted Amendment A2: AMU-56-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9545/0/S857-AMU-56-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: AMU-54-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9542/0/S857-AMU-54-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A2 AMU-56-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9545/0/S857-AMU-56-V-1",
@@ -482,7 +506,7 @@
       "classification": ""
     },
     {
-      "note": "A1: AMU-54-V-2",
+      "note": "Amend Adopted A1 AMU-54-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9542/0/S857-AMU-54-V-2",
@@ -491,9 +515,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRS35376-MUz-79B",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7996/0/DRS35376-MUz-79B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

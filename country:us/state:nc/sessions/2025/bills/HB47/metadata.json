@@ -1035,7 +1035,135 @@
       "classification": ""
     },
     {
-      "note": "A5: ANE-6-V-1",
+      "note": "Adopted Amendment A5: ANE-6-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1315/0/H47-ANE-6-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A4: ANE-4-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1314/0/H47-ANE-4-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A3: ANE-5-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1313/0/H47-ANE-5-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A2: ANE-2-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1308/0/H47-ANE-2-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ANE-3-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1310/0/H47-ANE-3-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ABR-5-V-10",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/850/0/H47-ABR-5-V-10",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Conf Report Adopted PCCS30207-NB-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1904/0/H47-PCCS30207-NB-1",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1910/0/H47-PCCS30207-NB-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Report Adopted Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1904/1/H47-CR-NBC-15044",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1910/1/H47-CR-NBC-15046",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Com Reported PCCS30207-NB-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1916/0/H47-PCCS30207-NB-1",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1899/0/H47-PCCS30207-NB-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1916/1/H47-CR-NBC-15045",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1899/1/H47-CR-NBC-15044",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Amend Adopted A5 ANE-6-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1315/0/H47-ANE-6-V-1",
@@ -1046,7 +1174,7 @@
       "classification": ""
     },
     {
-      "note": "A4: ANE-4-V-2",
+      "note": "Amend Adopted A4 ANE-4-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1314/0/H47-ANE-4-V-2",
@@ -1057,7 +1185,7 @@
       "classification": ""
     },
     {
-      "note": "A3: ANE-5-V-2",
+      "note": "Amend Adopted A3 ANE-5-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1313/0/H47-ANE-5-V-2",
@@ -1068,7 +1196,7 @@
       "classification": ""
     },
     {
-      "note": "A2: ANE-2-V-1",
+      "note": "Amend Adopted A2 ANE-2-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1308/0/H47-ANE-2-V-1",
@@ -1079,7 +1207,7 @@
       "classification": ""
     },
     {
-      "note": "A1: ANE-3-V-1",
+      "note": "Amend Adopted A1 ANE-3-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1310/0/H47-ANE-3-V-1",
@@ -1090,7 +1218,18 @@
       "classification": ""
     },
     {
-      "note": "A1: ABR-5-V-10",
+      "note": "Reptd Fav Com Substitute PCS40191-NBa-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1231/0/H47-PCS40191-NBa-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ABR-5-V-10",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/850/0/H47-ABR-5-V-10",
@@ -1099,9 +1238,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS40084-BRa-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/431/0/H47-PCS40084-BRa-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH40049-NBa-44B",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/197/0/DRH40049-NBa-44B",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

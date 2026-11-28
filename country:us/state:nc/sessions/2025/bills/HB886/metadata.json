@@ -385,7 +385,31 @@
       "classification": ""
     },
     {
-      "note": "A2: Amendment",
+      "note": "Adopted Amendment A2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5739/0/H886-A-NBC-16005",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5737/0/H886-A-NBC-16004",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A2 Amendment",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5739/0/H886-A-NBC-16005",
@@ -396,7 +420,7 @@
       "classification": ""
     },
     {
-      "note": "A1: Amendment",
+      "note": "Amend Adopted A1 Amendment",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5737/0/H886-A-NBC-16004",
@@ -405,9 +429,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRH40463-NHa-42",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4164/0/DRH40463-NHa-42",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

@@ -642,7 +642,75 @@
       "classification": ""
     },
     {
-      "note": "A1: ACI-35-V-2",
+      "note": "Adopted Amendment A1: ACI-35-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6618/0/S442-ACI-35-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A5: ACE-53-V-5",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5743/0/S442-ACE-53-V-5",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A3: ACE-59-V-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5741/0/S442-ACE-59-V-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ACE-62-V-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5738/0/S442-ACE-62-V-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Failed A3 ACI-36-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6627/0/S442-ACI-36-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Failed A2 ABN-17-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6617/0/S442-ABN-17-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ACI-35-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6618/0/S442-ACI-35-V-2",
@@ -653,7 +721,18 @@
       "classification": ""
     },
     {
-      "note": "A5: ACE-53-V-5",
+      "note": "Amend Failed A4 ACE-61-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5742/0/S442-ACE-61-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A5 ACE-53-V-5",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5743/0/S442-ACE-53-V-5",
@@ -664,7 +743,18 @@
       "classification": ""
     },
     {
-      "note": "A3: ACE-59-V-8",
+      "note": "Amend Failed A2 ACE-60-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5740/0/S442-ACE-60-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A3 ACE-59-V-8",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5741/0/S442-ACE-59-V-8",
@@ -675,7 +765,7 @@
       "classification": ""
     },
     {
-      "note": "A1: ACE-62-V-8",
+      "note": "Amend Adopted A1 ACE-62-V-8",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5738/0/S442-ACE-62-V-8",
@@ -684,9 +774,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRS35180-NB-2A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/2228/0/DRS35180-NB-2A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

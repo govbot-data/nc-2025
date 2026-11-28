@@ -277,7 +277,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ABB-22-V-1",
+      "note": "Adopted Amendment A1: ABB-22-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5704/0/H894-ABB-22-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ABB-22-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5704/0/H894-ABB-22-V-1",
@@ -286,9 +299,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRH40482-MH-115",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/4191/0/DRH40482-MH-115",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

@@ -233,7 +233,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ACH-34-V-2",
+      "note": "Adopted Amendment A1: ACH-34-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9076/0/S814-ACH-34-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ACH-34-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/9076/0/S814-ACH-34-V-2",
@@ -242,9 +255,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRSR35359-BX-7",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7804/0/DRSR35359-BX-7",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

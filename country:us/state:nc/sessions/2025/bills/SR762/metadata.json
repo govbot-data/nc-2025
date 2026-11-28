@@ -192,7 +192,20 @@
       "classification": ""
     },
     {
-      "note": "A1: ALG-10-V-1",
+      "note": "Adopted Amendment A1: ALG-10-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7123/0/S762-ALG-10-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A1 ALG-10-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7123/0/S762-ALG-10-V-1",
@@ -201,9 +214,19 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Filed DRSR45393-LG-170",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5388/0/DRSR45393-LG-170",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

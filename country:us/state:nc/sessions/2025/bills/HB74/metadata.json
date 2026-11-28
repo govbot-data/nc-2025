@@ -654,7 +654,53 @@
       "classification": ""
     },
     {
-      "note": "A4: ANB-16-V-4",
+      "note": "Adopted Amendment A4: ANB-16-V-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5377/0/H74-ANB-16-V-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A3: ANI-23-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5268/0/H74-ANI-23-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A2: AMQ-8-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5267/0/H74-AMQ-8-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ANB-15-V-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5266/0/H74-ANB-15-V-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amend Adopted A4 ANB-16-V-4",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5377/0/H74-ANB-16-V-4",
@@ -665,7 +711,7 @@
       "classification": ""
     },
     {
-      "note": "A3: ANI-23-V-2",
+      "note": "Amend Adopted A3 ANI-23-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5268/0/H74-ANI-23-V-2",
@@ -676,7 +722,7 @@
       "classification": ""
     },
     {
-      "note": "A2: AMQ-8-V-2",
+      "note": "Amend Adopted A2 AMQ-8-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5267/0/H74-AMQ-8-V-2",
@@ -687,7 +733,7 @@
       "classification": ""
     },
     {
-      "note": "A1: ANB-15-V-2",
+      "note": "Amend Adopted A1 ANB-15-V-2",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5266/0/H74-ANB-15-V-2",
@@ -696,9 +742,52 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS10484-NExfra-4",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/5067/0/H74-PCS10484-NExfra-4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Failed A1 AMHA-9-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1222/0/H74-AMHA-9-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS30135-MHxfa-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/1146/0/H74-PCS30135-MHxfa-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH40069-MHa-11A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/322/0/DRH40069-MHa-11A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {

@@ -18,6 +18,28 @@
   ],
   "actions": [
     {
+      "description": "Re-ref Com On Rules, Calendar, and Operations of the House",
+      "date": "2026-10-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
+      "description": "Withdrawn From Cal",
+      "date": "2026-10-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T16:33:15Z"
+      }
+    },
+    {
       "description": "Placed On Cal For 09/02/2026",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -824,7 +846,42 @@
       "classification": ""
     },
     {
-      "note": "A1: Amendment",
+      "note": "Adopted Amendment A1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7010/0/H96-A-NBC-16719",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Adopted Amendment A1: ACE-32-V-1",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3530/0/H96-ACE-32-V-1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "Vetoed 07/09/2025 Veto Document",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7283/0/H96-BD-NBC-16795",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 Amendment",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7010/0/H96-A-NBC-16719",
@@ -835,7 +892,18 @@
       "classification": ""
     },
     {
-      "note": "A1: ACE-32-V-1",
+      "note": "Reptd Fav Com Substitute PCS30487-CE-27",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/6695/0/H96-PCS30487-CE-27",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amend Adopted A1 ACE-32-V-1",
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/3530/0/H96-ACE-32-V-1",
@@ -844,9 +912,30 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reptd Fav Com Substitute PCS40303-CE-2",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/2600/0/H96-PCS40303-CE-2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Filed DRH30045-NO-21A",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/362/0/DRH30045-NO-21A",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
   "citations": [],
   "sources": [
     {
@@ -862,7 +951,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T09:21:53Z",
+    "logs_latest_update": "2026-11-28T16:33:15Z",
     "text_extraction_latest_update": "2026-09-01T09:23:08.920019Z"
   }
 }
