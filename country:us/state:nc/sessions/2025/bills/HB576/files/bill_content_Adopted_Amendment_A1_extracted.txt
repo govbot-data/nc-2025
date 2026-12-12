@@ -1,0 +1,18 @@
+Title: 
+Official Title: 
+Source: versions - Adopted Amendment A1
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+AAAAADDDDDOOOOOPPPPPTTTTTEEEEEDDDDD
+AAAAAAA111111
+
+AAAAADDDDDOOOOOPPPPPTTTTTEEEEEDDDDD
+AAAAAAA111111
+TTTTThhhhheeeee oooooffffffffffiiiiiccccciiiiiaaaaalllll cccccooooopppppyyyyy ooooofffff ttttthhhhhiiiiisssss dddddooooocccccuuuuummmmmeeeeennnnnttttt,,,,, wwwwwiiiiittttthhhhh sssssiiiiigggggnnnnnaaaaatttttuuuuurrrrreeeeesssss
+aaaaannnnnddddd vvvvvooooottttteeeee iiiiinnnnnfffffooooorrrrrmmmmmaaaaatttttiiiiiooooonnnnn,,,,, iiiiisssss aaaaavvvvvaaaaaiiiiilllllaaaaabbbbbllllleeeee iiiiinnnnn ttttthhhhheeeee
+SSSSSeeeeennnnnaaaaattttteeeee PPPPPrrrrriiiiinnnnnccccciiiiipppppaaaaalllll CCCCCllllleeeeerrrrrkkkkk'''''sssss OOOOOffffffffffiiiiiccccceeeee
