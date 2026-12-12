@@ -1,0 +1,12 @@
+Title: 
+Official Title: 
+Source: versions - Adopted Amendment A1
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+A
+
+A
