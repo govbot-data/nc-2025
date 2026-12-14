@@ -18,6 +18,26 @@
   ],
   "actions": [
     {
+      "description": "Conferees Reappointed",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T21:38:50Z"
+      }
+    },
+    {
+      "description": "Conf Com Dismissed",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-14T21:38:50Z"
+      }
+    },
+    {
       "description": "Conf Com Appointed",
       "date": "2026-06-24",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -683,7 +703,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:57:26Z",
+    "logs_latest_update": "2026-12-14T21:38:50Z",
     "text_extraction_latest_update": "2026-12-12T20:20:13.808397Z",
     "text_extraction_from_logs_update": "2026-07-21T18:57:26Z"
   }
