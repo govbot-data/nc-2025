@@ -1,7 +1,7 @@
 {
   "legislative_session": "2025",
   "identifier": "SB 507",
-  "title": "Auto Enrollment in Advanced ELA Courses.",
+  "title": "Truth in Taxation.",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -17,6 +17,73 @@
     }
   ],
   "actions": [
+    {
+      "description": "Special Message Sent To Senate",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
+    {
+      "description": "Passed 3rd Reading",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
+    {
+      "description": "Passed 2nd Reading",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
+    {
+      "description": "Added to Calendar",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
+    {
+      "description": "Cal Pursuant Rule 36(b)",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
+    {
+      "description": "Reptd Fav Com Substitute",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:10Z"
+      }
+    },
     {
       "description": "Ref To Com On Rules, Calendar, and Operations of the House",
       "date": "2025-04-14",
@@ -283,9 +350,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Edition 3",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S507v3.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Reptd Fav Com Substitute PCS45599-BA-44",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10416/0/S507-PCS45599-BA-44",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Reptd Fav Com Substitute PCS35257-BN-3",
       "links": [
@@ -324,7 +413,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:57:27Z",
+    "logs_latest_update": "2026-12-16T00:52:10Z",
     "text_extraction_latest_update": "2026-12-12T20:20:49.648973Z",
     "text_extraction_from_logs_update": "2026-07-21T18:57:27Z"
   }

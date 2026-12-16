@@ -20,6 +20,16 @@
   ],
   "actions": [
     {
+      "description": "Failed to Override Veto",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
       "description": "Placed On Cal For 04/21/2026",
       "date": "2026-04-06",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -1386,7 +1396,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:57:26Z",
+    "logs_latest_update": "2026-12-16T00:52:09Z",
     "text_extraction_latest_update": "2026-12-12T20:22:08.335332Z",
     "text_extraction_from_logs_update": "2026-07-21T18:57:26Z"
   }

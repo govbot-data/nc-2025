@@ -18,6 +18,100 @@
   ],
   "actions": [
     {
+      "description": "Conf Report #2 Adopted",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Added to Calendar",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Conf Com #2 Reported",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Conf Rpt Withdrawn",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Withdrawn From Cal",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Cal Pursuant Rule 36(b)",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Reptd Fav For Adoption",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Ref To Com On Rules, Calendar, and Operations of the House",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
+      "description": "Conf Com Reported",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
       "description": "Conferees Changed",
       "date": "2026-12-14",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -757,6 +851,94 @@
       "classification": ""
     },
     {
+      "note": "Conf Report #2 Adopted PCCS40776-CV-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10423/0/H308-PCCS40776-CV-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Report #2 Adopted Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10423/1/H308-CR-NBC-18209",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Com #2 Reported PCCS40776-CV-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/0/H308-PCCS40776-CV-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com #2 Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/1/H308-CR-NBC-18208",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Rpt Withdrawn PCCS40775-CV-7",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10424/0/H308-PCCS40775-CV-7",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Rpt Withdrawn Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10424/1/H308-CR-NBC-18207",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Conf Com Reported PCCS40775-CV-7",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10407/0/H308-PCCS40775-CV-7",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10407/1/H308-CR-NBC-18185",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
       "note": "Amend Tabled A2 ACNXFR-31-V-4",
       "links": [
         {
@@ -838,7 +1020,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-14T21:38:49Z",
+    "logs_latest_update": "2026-12-16T00:52:09Z",
     "text_extraction_latest_update": "2026-12-14T21:39:41.233064Z",
     "text_extraction_from_logs_update": "2026-12-14T21:38:49Z"
   }

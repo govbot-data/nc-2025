@@ -19,6 +19,16 @@
   ],
   "actions": [
     {
+      "description": "Conf Com Dismissed",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T00:52:09Z"
+      }
+    },
+    {
       "description": "Conf Com Appointed",
       "date": "2026-06-30",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -760,7 +770,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:57:27Z",
+    "logs_latest_update": "2026-12-16T00:52:09Z",
     "text_extraction_latest_update": "2026-12-12T20:16:19.753827Z",
     "text_extraction_from_logs_update": "2026-07-21T18:57:27Z"
   }

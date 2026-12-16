@@ -612,14 +612,6 @@
       "organization_id": null
     },
     {
-      "name": "Longest",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Longest\"}",
-      "organization_id": null
-    },
-    {
       "name": "Majeed",
       "classification": "cosponsor",
       "entity_type": "person",
