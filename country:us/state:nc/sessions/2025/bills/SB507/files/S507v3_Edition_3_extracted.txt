@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - Edition 3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GENERAL ASSEMBLY OF NORTH CAROLINA
+SESSION 2025
+S 3
+SENATE BILL 507
+Education/Higher Education Committee Substitute Adopted 4/2/25
+House Committee Substitute Favorable 12/15/26
+Short Title: Truth in Taxation. (Public)
+Sponsors:
+Referred to:
+March 26, 2025
+1 A BILL TO BE ENTITLED
+2 AN ACT TO REQUIRE A SEPARATE TWO-THIRDS VOTE WHEN A LOCAL
+3 GOVERNING BOARD SEEKS TO ADOPT A PROPERTY TAX RATE EXCEEDING
+4 THE REVENUE-NEUTRAL RATE IN REAPPRAISAL YEARS OR THE CURRENT
+5 YEAR TAX RATE IN NONREAPPRAISAL YEARS.
+6 The General Assembly of North Carolina enacts:
+7 SECTION 1.(a) G.S. 159-13(b) is amended by adding a new subdivision to read:
+8 "(7a) The governing board shall follow the procedure required under G.S. 159-13.3
+9 in order to adopt a property tax rate exceeding a rate authorized under that
+10 section."
+11 SECTION 1.(b) Chapter 159 of the General Statutes is amended by adding a new
+12 section to read:
+13 "§ 159-13.3. Adoption of property tax rate exceeding revenue-neutral or current rate.
+14 (a) Rate Prohibition. – The governing board of a taxing unit may not adopt a property tax
+15 rate exceeding the amount authorized under this subsection unless a resolution or ordinance is
+16 adopted by the governing board as required under this section. This section applies to a governing
+17 board seeking to adopt a property tax rate exceeding the following:
+18 (1) The revenue-neutral tax rate, in a year in which a general reappraisal of
+19 property is conducted.
+20 (2) The tax rate of the unit for the current tax year, in a year in which a general
+21 reappraisal of property is not conducted.
+22 (b) Public Hearing. – The governing board shall hold a public hearing on the matter of
+23 exceeding the property tax rate authorized under subsection (a) of this section. The public hearing
+24 may be held at or before the public hearing required under G.S. 159-12. The governing board
+25 shall cause notice of the public hearing to be published (i) in a newspaper of general circulation
+26 in the area once a week for two consecutive weeks prior to the public hearing and (ii) on the
+27 website and any social media accounts of the taxing unit at least 14 days prior to the public
+28 hearing. If the public hearing occurs at the same time as the public hearing required under
+29 G.S. 159-12, the governing board shall dedicate a portion of the hearing to the proposed property
+30 tax rate at which time any persons who wish to be heard on the subject may appear. If subsection
+31 (e) of this section applies, the governing board shall hold a separate public hearing prior to
+32 amending the budget ordinance.
+33 (c) Approval. – The governing board shall vote on the matter of exceeding the rate
+34 authorized under subsection (a) of this section at the hearing required under subsection (b) of this
+35 section. The governing board shall adopt a resolution or ordinance to exceed the authorized rate
+*S507-v-3*
+
+General Assembly Of North Carolina Session 2025
+1 by a vote of at least two-thirds of all members of the governing board, which shall occur prior to
+2 adopting the budget ordinance or, if subsection (e) of this section applies, amending the budget
+3 ordinance.
+4 (d) Tax Refund. – A governing board that fails to comply with this section shall refund
+5 any amount of property taxes collected in excess of the amount that would have been collected
+6 under the rate authorized under subsection (a) of this section. Refunds provided for under this
+7 section are considered lawfully issued refunds under G.S. 105-380.
+8 (e) Amending the Budget Ordinance. – If the governing board of a taxing unit adopts a
+9 property tax rate in its budget ordinance that is at or below the rate authorized under subsection
+10 (a) of this section, but then seeks to amend the budget ordinance to increase the property tax rate
+11 above the rate authorized under subsection (a) of this section due to the local government
+12 receiving revenues that are substantially less than the amount anticipated, as authorized under
+13 G.S. 159-15, the governing board shall follow the procedures required under this section prior to
+14 amending the budget to adopt the increased property tax rate.
+15 (f) Applicability. – This section shall not apply when the governing board is ordered to
+16 amend its budget to increase or reduce a property tax levy or in any manner alter a property
+17 taxpayer's liability by a court of competent jurisdiction or by a State agency having the power to
+18 compel the levy of taxes by the governing board, as provided under G.S. 159-15."
+19 SECTION 1.(c) G.S. 105-380(a) reads as rewritten:
+20 "(a) The governing body of a taxing unit is prohibited from releasing, refunding, or
+21 compromising all or any portion of the taxes levied against any property within its jurisdiction
+22 except as expressly provided in this Subchapter.Subchapter or under G.S. 159-13.3."
+23 SECTION 1.(d) G.S. 159-15 reads as rewritten:
+24 "§ 159-15. Amendments to the budget ordinance.
+25 Except as otherwise restricted by law, the governing board may amend the budget ordinance
+26 at any time after the ordinance's adoption in any manner, so long as the ordinance, as amended,
+27 continues to satisfy the requirements of G.S. 159-8 and 159-13. However, except as otherwise
+28 provided in this section, no amendment may increase or reduce a property tax levy or in any
+29 manner alter a property taxpayer's liability, unless the board is ordered to do so by a court of
+30 competent jurisdiction, or by a State agency having the power to compel the levy of taxes by the
+31 board.
+32 If after July 1 the local government receives revenues that are substantially more or less than
+33 the amount anticipated, the governing body may, before January 1 following adoption of the
+34 budget, amend the budget ordinance to reduce or increase the property tax levy to account for the
+35 unanticipated increase or reduction in revenues.revenues, provided that the governing body
+36 adheres to the requirements under G.S. 159-13.3.
+37 The governing board by appropriate resolution or ordinance may authorize the budget officer
+38 to transfer moneys from one appropriation to another within the same fund subject to such
+39 limitations and procedures as it may prescribe. Any such transfers shall be reported to the
+40 governing board at its next regular meeting and shall be entered in the minutes."
+41 SECTION 1.(e) Subsection (c) of this section is effective when it becomes law and
+42 applies to refunds issued on or after that date. The remainder of this section is effective when it
+43 becomes law and applies to budget ordinances, and amendments to budget ordinances, adopted
+44 for fiscal years beginning on or after July 1, 2027.
+45 SECTION 2. Except as otherwise provided, this act is effective when it becomes
+46 law.
+Page 2 Senate Bill 507-Third Edition
