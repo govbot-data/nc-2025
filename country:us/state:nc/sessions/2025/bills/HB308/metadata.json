@@ -18,6 +18,26 @@
   ],
   "actions": [
     {
+      "description": "Placed On Cal For 12/18/2026",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T11:24:10Z"
+      }
+    },
+    {
+      "description": "Conf Com #2 Reported",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T11:24:10Z"
+      }
+    },
+    {
       "description": "Conf Report #2 Adopted",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -851,6 +871,36 @@
       "classification": ""
     },
     {
+      "note": "Conf Com #2 Reported PCCS40776-CV-8",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10428/0/H308-PCCS40776-CV-8",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/0/H308-PCCS40776-CV-8",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Conf Com #2 Reported Conference Report",
+      "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10428/1/H308-CR-NBC-18210",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/1/H308-CR-NBC-18208",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
       "note": "Conf Report #2 Adopted PCCS40776-CV-8",
       "links": [
         {
@@ -866,28 +916,6 @@
       "links": [
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10423/1/H308-CR-NBC-18209",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": "committee-report"
-    },
-    {
-      "note": "Conf Com #2 Reported PCCS40776-CV-8",
-      "links": [
-        {
-          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/0/H308-PCCS40776-CV-8",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Conf Com #2 Reported Conference Report",
-      "links": [
-        {
-          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10425/1/H308-CR-NBC-18208",
           "media_type": "application/pdf"
         }
       ],
@@ -1020,7 +1048,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:52:09Z",
+    "logs_latest_update": "2026-12-17T11:24:10Z",
     "text_extraction_latest_update": "2026-12-16T00:52:48.607464Z",
     "text_extraction_from_logs_update": "2026-12-16T00:52:09Z"
   }

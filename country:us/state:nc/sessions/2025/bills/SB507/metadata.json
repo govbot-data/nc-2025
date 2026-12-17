@@ -7,7 +7,8 @@
     "bill"
   ],
   "subject": [
-    "BOARDS; CURRICULUM; EDUCATION; EDUCATION BOARDS; EDUCATIONAL TESTING; ELEMENTARY EDUCATION; KINDERGARTEN; LANGUAGES; LOCAL GOVERNMENT; PUBLIC; PUBLIC INSTRUCTION DEPT.; REPORTING; SECONDARY EDUCATION; STUDENTS; TESTING"
+    "APPRAISALS; BOARDS; CITY COUNCILS; COUNTIES; COUNTY COMMISSIONERS; CURRICULUM; EDUCATION; EDUCATION BOARDS; EDUCATIONAL TESTING; ELEMENTARY EDUCATION; KINDERGARTEN; LANGUAGES; LOCAL GOVERNMENT; MUNICIPALITIES; PROPERTY; PUBLIC; PUBLIC INSTRUCTION DEPT.; REAL ESTATE; REPORTING; SECONDARY EDUCATION; STUDENTS; TAXATION; TAXES",
+    "PROPERTY; TESTING; TITLE CHANGE; LOCAL ORDINANCES"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -17,6 +18,28 @@
     }
   ],
   "actions": [
+    {
+      "description": "Ref To Com On Rules and Operations of the Senate",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T11:24:09Z"
+      }
+    },
+    {
+      "description": "Special Message Received For Concurrence in H Com Sub",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T11:24:09Z"
+      }
+    },
     {
       "description": "Special Message Sent To Senate",
       "date": "2026-12-15",
@@ -413,7 +436,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:52:10Z",
+    "logs_latest_update": "2026-12-17T11:24:09Z",
     "text_extraction_latest_update": "2026-12-16T00:52:45.322214Z",
     "text_extraction_from_logs_update": "2026-12-16T00:52:10Z"
   }
