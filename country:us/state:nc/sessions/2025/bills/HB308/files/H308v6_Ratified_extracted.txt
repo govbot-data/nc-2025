@@ -1,0 +1,1580 @@
+Title: 
+Official Title: 
+Source: versions - Ratified
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+GENERAL ASSEMBLY OF NORTH CAROLINA
+SESSION 2025
+HOUSE BILL 308
+RATIFIED BILL
+AN ACT TO MODIFY CERTAIN GENERAL STATUTES RELATED TO CRIMINAL AND
+CIVIL LAW.
+The General Assembly of North Carolina enacts:
+THE HALO ACT
+SECTION 6.1.(a) Article 30 of Chapter 14 of the General Statutes is amended by
+adding a new section to read:
+"§ 14-223.1. Approaching a first responder with specified intent after a warning.
+(a) Definitions. – For purposes of this section, the following definitions apply:
+(1) First responder. – Means any of the following:
+a. A law enforcement officer.
+b. A firefighter.
+c. An emergency medical technician or a medical responder.
+d. A probation or parole officer.
+e. A person whose employment duties include the custody,
+transportation, or management of persons who are detained or
+confined to a detention facility, youth development center, or
+correctional institution operated under the jurisdiction of the State or
+a local government.
+(2) Harass. – To willfully engage in a course of conduct directed at a first
+responder which intentionally causes substantial emotional distress in that
+first responder and serves no legitimate purpose. Merely observing, taking
+photographs, or recording a first responder without another overt act shall not
+be included in this definition.
+(b) Offense. – It is unlawful for a person, after receiving a verbal warning not to approach
+from a person he or she knows or reasonably should know is a first responder, who is engaged in
+the lawful performance of a legal duty, to knowingly and willfully violate the warning and
+approach or remain within 25 feet of the first responder with the intent to do any of the following:
+(1) Impede or interfere with the first responder's ability to perform his or her duty.
+(2) Threaten the first responder with physical harm.
+(3) Harass the first responder.
+Merely observing, taking photographs, or recording a first responder without another overt
+act shall not constitute a violation of this subsection.
+(c) Punishment. – Unless the conduct is covered under some other provision of law
+providing greater punishment, a person who violates subsection (b) of this section is guilty of a
+Class 2 misdemeanor."
+SECTION 6.1.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+THEFT TOOLS OFFENSE
+*H308-v-6*
+
+SECTION 8.(a) Article 16 of Chapter 14 of the General Statutes is amended by
+adding a new section to read:
+"§ 14-72.13. Possession of theft tools with intent to commit larceny from a merchant.
+(a) A person is guilty of a Class I felony if the person is located within the area of a retail
+establishment where goods are stored or offered for sale while knowingly possessing any theft
+tools with the intent to use the theft tools to commit larceny from a merchant.
+(b) Definitions. –
+(1) Theft detection shielding device. – Any laminated, coated, lined, or otherwise
+modified bag, container, or device designed or intended to shield merchandise
+from detection by an electronic or magnetic theft detection system.
+(2) Theft tools. – Any theft detection shielding device or any tool, instrument, or
+article designed or adapted to do either of the following:
+a. Defeat, circumvent, deactivate, or remove any antishoplifting or
+inventory control device, as defined in G.S. 14-72.11.
+b. Facilitate the concealment, removal, or carrying away of merchandise
+without payment."
+SECTION 8.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+INDECENT EXPOSURE OFFENSE
+SECTION 9.(a) G.S. 14-190.9 reads as rewritten:
+"§ 14-190.9. Indecent exposure.
+(a) Unless the conduct is punishable under subsection (a1) of this section, any person
+who shall willfully expose the private parts of his or her person in any public place and in the
+presence of any other person or persons, except for those places designated for a public purpose
+where the same sex exposure is incidental to a permitted activity, or aids or abets in any such act,
+or who procures another to perform such act; or any person, who as owner, manager, lessee,
+director, promoter or agent, or in any other capacity knowingly hires, leases or permits the land,
+building, or premises of which he is owner, lessee or tenant, or over which he has control, to be
+used for purposes of any such act, shall be guilty of a Class 2 misdemeanor.
+(a1) Unless the conduct is prohibited by another law providing greater punishment, any
+person at least 18 years of age who shall willfully expose the private parts of his or her person in
+any public place in the presence of a minor as defined in G.S. 14-190.13 for the purpose of
+arousing or gratifying sexual desire shall be guilty of a Class H felony. An offense committed
+under this subsection shall not be considered to be a lesser included offense under G.S. 14-202.1.
+After a conviction of an offense under this subsection, the sentencing court shall require the
+person to register as a sex offender pursuant to Article 27A of this Chapter.
+(a2) Unless the conduct is prohibited by another law providing greater punishment, any
+person who shall willfully expose the private parts of his or her person in the presence of anyone
+other than a consenting adult on the private premises of another or so near thereto as to be seen
+from such private premises for the purpose of arousing or gratifying sexual desire is guilty of a
+Class 2 misdemeanor.
+(a4) Unless the conduct is punishable by another law providing greater punishment, any
+person at least 18 years of age who shall willfully expose the private parts of his or her person in
+a private residence of which they are not a resident and in the presence of a minor as defined in
+G.S. 14-190.13 who is a resident of that private residence shall be guilty of a Class 2
+misdemeanor.
+(a5) Unless the conduct is prohibited by another law providing greater punishment, any
+person located in a private place who shall willfully expose the private parts of his or her person
+with the knowing intent to be seen by a person in a public place shall be guilty of a Class 2
+misdemeanor.
+Page 2 House Bill 308-Ratified
+
+(a6) Habitual Indecent Exposure. – An offense pursuant to subsection (a), (a2), (a4), or
+(a5) of this section, which occurs after a conviction pursuant to subsection (a), (a1), (a2), (a4), or
+(a5) of this section, shall be punished as a Class F felony. After a conviction of an offense under
+this subsection, the sentencing court shall require the person to register as a sex offender pursuant
+to Article 27A of this Chapter.
+(a7) Aggravated Habitual Indecent Exposure. – An offense pursuant to subsection (a1) of
+this section, which occurs after a conviction pursuant to subsection (a), (a1), (a2), (a4), or (a5) of
+this section, shall be punished as a Class E felony. After a conviction of an offense under this
+subsection, the sentencing court shall require the person to register as a sex offender pursuant to
+Article 27A of this Chapter.
+(b) Notwithstanding any other provision of law, a woman may breast feed in any public
+or private location where she is otherwise authorized to be, irrespective of whether the nipple of
+the mother's breast is uncovered during or incidental to the breast feeding.
+(c) Notwithstanding any other provision of law, a local government may regulate the
+location and operation of sexually oriented businesses. Such local regulation may restrict or
+prohibit nude, seminude, or topless dancing to the extent consistent with the constitutional
+protection afforded free speech."
+SECTION 9.(b) G.S. 14-208.6(5) reads as rewritten:
+"(5) Sexually violent offense. – A violation of former G.S. 14-27.6 (attempted rape
+or sexual offense), G.S. 14-27.21 (first-degree forcible rape), G.S. 14-27.22
+(second-degree forcible rape), G.S. 14-27.23 (statutory rape of a child by an
+adult), G.S. 14-27.24 (first-degree statutory rape), G.S. 14-27.25(a) (statutory
+rape of a person who is 15 years of age or younger and where the defendant is
+at least six years older), G.S. 14-27.26 (first-degree forcible sexual offense),
+G.S. 14-27.27 (second-degree forcible sexual offense), G.S. 14-27.28
+(statutory sexual offense with a child by an adult), G.S. 14-27.29 (first-degree
+statutory sexual offense), G.S. 14-27.30(a) (statutory sexual offense with a
+person who is 15 years of age or younger and where the defendant is at least
+six years older), G.S. 14-27.31 (sexual activity by a substitute parent or
+custodian), G.S. 14-27.32 (sexual activity with a student), G.S. 14-27.33
+(sexual battery), G.S. 14-43.11 (human trafficking) if (i) the offense is
+committed against a minor who is less than 18 years of age or (ii) the offense
+is committed against any person with the intent that they be held in sexual
+servitude, G.S. 14-43.13 (subjecting or maintaining a person for sexual
+servitude), G.S. 14-178 (incest between near relatives), G.S. 14-190.6
+(employing or permitting minor to assist in offenses against public morality
+and decency), G.S. 14-190.9(a1) (felonious indecent exposure),
+G.S. 14-190.9(a6) (habitual indecent exposure), G.S. 14-190.9(a7)
+(aggravated habitual indecent exposure), G.S. 14-190.16 (first degree sexual
+exploitation of a minor), G.S. 14-190.17 (second degree sexual exploitation
+of a minor), G.S. 14-190.17A (third degree sexual exploitation of a minor),
+G.S. 14-190.17C (obscene visual representation of sexual exploitation of a
+minor), G.S. 14-202.1 (taking indecent liberties with children), G.S. 14-202.3
+(Solicitation of child by computer or certain other electronic devices to
+commit an unlawful sex act), G.S. 14-202.4(a) (taking indecent liberties with
+a student), G.S. 14-205.2(c) or (d) (patronizing a prostitute who is a minor or
+has a mental disability), G.S. 14-205.3(b) (promoting prostitution of a minor
+or a person who has a mental disability), G.S. 14-318.4(a1) (parent or
+caretaker commit or permit act of prostitution with or by a juvenile), or
+G.S. 14-318.4(a2) (commission or allowing of sexual act upon a juvenile by
+parent or guardian). The term also includes the following: a solicitation or
+House Bill 308-Ratified Page 3
+
+conspiracy to commit any of these offenses; aiding and abetting any of these
+offenses."
+SECTION 9.(c) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+MODIFY ACCESS PROCESS FOR CHILDREN'S ADVOCACY CENTER RECORDS
+SECTION 10.(a) G.S. 108A-77.4 reads as rewritten:
+"§ 108A-77.4. Access to Children's Advocacy Center records.
+(a) In the case of a child referred to a Children's Advocacy Center by a department, the
+following records or information, which are created, compiled, maintained, or received by a
+Children's Advocacy Center when performing or coordinating services described in this section,
+shall be part of a department's record for the juvenile receiving protective services and shall be
+confidential:
+(1) A child medical evaluation.
+(2) A forensic interview.
+(3) Any other information received by a department from a Children's Advocacy
+Center, including electronic records.
+Disclosure of information and records in this subsection shall be governed by
+G.S. 7B-302(a1), 7B-505.1, 7B-601(c), 7B-2901(b), and 7B-3100.
+(b) In the case of a child referred to a Children's Advocacy Center by law enforcement,
+unless required by federal law, the following records or information, which are created, compiled,
+maintained, or received by a Children's Advocacy Center when performing or coordinating
+services described in this section, shall be confidential and shall only be released in accordance
+with this subsection:
+(1) A law enforcement child medical evaluation.
+(2) A forensic interview.
+(3) Any other information received by law enforcement from a Children's
+Advocacy Center, including electronic records.
+(c) Disclosure of information and records outlined in subsection (b) of this section is
+authorized and shall only be released without a court order or otherwise made available to the
+following:
+(1) The North Carolina Department of Health and Human Services and county
+departments.
+(2) Law enforcement agencies, a prosecuting the office of the district attorney, a
+tribal prosecutor for the Eastern Band of Cherokee Indians, or the Office of
+the Attorney General.
+(3) Health care providers or local management entity/managed care organizations
+providing medical or psychiatric care or services to the child, in the case of
+medical or mental health records.
+(4) The North Carolina Child Fatality Task Force.
+(5) As permitted under G.S. 7B-3100.
+(d) Except as specifically authorized in this section, records of a child which are created,
+compiled, maintained, or received by a Children's Advocacy Center shall only be released in civil
+actions or criminal actions unrelated to the victim evaluated or interviewed at the Children's
+Advocacy Center pursuant to an order of a court of competent jurisdiction upon a finding by the
+court that the records are necessary for the determination of a criminal, civil, or administrative
+matter and the information cannot be obtained from the Department of Health and Human
+Services, a law enforcement agency, the prosecuting attorney, a department, or the Attorney
+General. The order shall include an order for an in camera inspection and protective order. For
+civil and administrative matters, prior to issuing such an order, a Children's Advocacy Center
+shall receive notice and an opportunity to be heard. After conducting an in camera inspection of
+Page 4 House Bill 308-Ratified
+
+the records, the court shall only release the information from the records that is material and
+relevant to the matter before the court and necessary to the proper administration of justice.
+(e) Employees or designated agents of a Children's Advocacy Center may confirm with
+another Children's Advocacy Center that a child has been seen for services at its facility when
+necessary for the child, caregiver, or Children's Advocacy Center to receive essential support or
+services and with necessary confidentiality provisions in place, consistent with State and federal
+law. Children's Advocacy Centers may share information regarding a child with another
+Children's Advocacy Center to the extent that the information is necessary for the provision of
+services to a child by a Children's Advocacy Center, its multidisciplinary team, or other contract
+service providers.
+(f) A Children's Advocacy Center employee or designated agent may share limited
+information with Children's Advocacy Centers of North Carolina, Inc., or other contract service
+providers, when necessary for the child, caregiver, or Children's Advocacy Center to receive
+essential support or services and with necessary confidentiality provisions in place, consistent
+with State and federal law.
+(g) No person or agency to whom disclosure of information created or compiled at a
+Children's Advocacy Center is made shall duplicate or disclose that information to any other
+person or agency, except as permitted in this section. The Department of Health and Human
+Services, a department, law enforcement agencies, the prosecuting attorney, a court of competent
+jurisdiction, and the Attorney General are exempted from the requirements of this section. Any
+information disclosed under this subsection shall remain confidential.
+(h) Records created pursuant to this Article shall not be considered public records under
+Chapter 132 of the General Statutes.
+(i) Information and records outlined in subsection (b) of this section and released to law
+enforcement agencies, the office of the district attorney, or the Office of the Attorney General
+shall be deemed to be in need of a protective order and in satisfaction of the provisions of
+G.S. 15A-908 without the need for an in camera inspection. Information and records provided
+pursuant to this section shall be accompanied by a protective order which may be granted ex
+parte pursuant to G.S. 15A-908 restricting the use of the information and records to the action
+under seal, until further order of the court."
+SECTION 10.(b) This section becomes effective March 1, 2027.
+IGNITION INTERLOCK CHANGE
+SECTION 10.1.(a) G.S. 20-17.8 reads as rewritten:
+"§ 20-17.8. Restoration of a license after certain driving while impaired convictions;
+ignition interlock.
+(a) Scope. – This section applies to a person whose license was revoked as a result of a
+conviction of driving while impaired, G.S. 20-138.1, and any of the following conditions is met:
+(1) The person had an alcohol concentration of 0.15 or more.
+(2) The person has been convicted of another offense involving impaired driving,
+which offense occurred within seven years immediately preceding the date of
+the offense for which the person's license has been revoked.
+(3) The person was sentenced pursuant to G.S. 20-179(f3).
+For purposes of subdivision (1) of this subsection, the results of a chemical analysis, as shown
+by an affidavit or affidavits executed pursuant to G.S. 20-16.2(c1), shall be used by the Division
+to determine that person's alcohol concentration.
+…
+(c) Length of Requirement. – Except as otherwise provided in subsection (g1) of this
+section, the requirements of subsection (b) shall remain in effect for one of the following:
+(1) One year from the date of restoration if the original revocation period was one
+year.
+House Bill 308-Ratified Page 5
+
+(2) Three years from the date of restoration if the original revocation period was
+four years.
+(3) Seven years from the date of restoration if the original revocation was a
+permanent revocation.
+…
+(d) Effect of Limited Driving Privileges. – If the person was eligible for and received a
+limited driving privilege under G.S. 20-179.3, with the ignition interlock requirement contained
+in G.S. 20-179.3(g5), the period of time for which that limited driving privilege was held shall
+be applied towards the requirements of subsection (c).
+(d1) Effect of Conviction in Other Jurisdiction. – If the license was revoked as a result of
+a conviction in another jurisdiction, any period of time for which the person complied with an
+ignition interlock requirement related to that offense in the other jurisdiction shall be applied
+toward the requirement in subsection (c) of this section. The person shall be responsible for
+providing sufficient documentation from the other jurisdiction's licensing authority
+demonstrating such compliance to the division.
+…."
+SECTION 10.1.(b) This section is effective when it becomes law.
+FALSE PRETENSES CHANGES
+SECTION 10.2.(a) G.S. 42-59(2) reads as rewritten:
+"(2) "Criminal activity" means (i) activity that would constitute a violation of
+G.S. 90-95 other than a violation of G.S. 90-95(a)(3), or a conspiracy to
+violate any provision of G.S. 90-95 other than G.S. 90-95(a)(3); or (ii) other
+criminal activity that threatens the health, safety, or right of peaceful
+enjoyment of the entire premises by other residents or employees of the
+landlord.landlord; or (iii) obtaining rental property or other lodging by use of
+any type or manner of fraud or false pretense."
+SECTION 10.2.(b) G.S. 14-100 reads as rewritten:
+"§ 14-100. Obtaining property by false pretenses.
+(a) If any person shall knowingly and designedly by means of any kind of false pretense
+whatsoever, whether the false pretense is of a past or subsisting fact or of a future fulfillment or
+event, obtain or attempt to obtain from any person within this State any money, goods, property,
+services, chose in action, rental housing or lodging, or other thing of value with intent to cheat or
+defraud any person of such money, goods, property, services, chose in action action, rental
+housing or lodging, or other thing of value, such person shall be guilty of a felony: Provided, that
+if, on the trial of anyone indicted for such crime, it shall be proved that he obtained the property
+in such manner as to amount to larceny or embezzlement, the jury shall have submitted to them
+such other felony proved; and no person tried for such felony shall be liable to be afterwards
+prosecuted for larceny or embezzlement upon the same facts: Provided, further, that it shall be
+sufficient in any indictment for obtaining or attempting to obtain any such money, goods,
+property, services, chose in action, or other thing of value by false pretenses to allege that the
+party accused did the act with intent to defraud, without alleging an intent to defraud any
+particular person, and without alleging any ownership of the money, goods, property, services,
+chose in action or other thing of value; and upon the trial of any such indictment, it shall not be
+necessary to prove either an intent to defraud any particular person or that the person to whom
+the false pretense was made was the person defrauded, but it shall be sufficient to allege and
+prove that the party accused made the false pretense charged with an intent to defraud. If the
+value of the money, goods, property, services, chose in action, or other thing of value is one
+hundred thousand dollars ($100,000) or more, a violation of this section is a Class C felony. If
+the value of the money, goods, property, services, chose in action, or other thing of value is less
+than one hundred thousand dollars ($100,000), a violation of this section is a Class H felony.
+Page 6 House Bill 308-Ratified
+
+(b) Evidence of nonfulfillment of a contract obligation standing alone shall not establish
+the essential element of intent to defraud.
+(b1) In any prosecution for violation of this section, the State is not required to establish
+that all of the acts constituting the crime occurred in this State or within a single city, county, or
+local jurisdiction of this State, and it is no defense that not all of the acts constituting the crime
+occurred in this State or within a single city, county, or local jurisdiction of this State.
+(c) For purposes of this section, "person" means person, association, consortium,
+corporation, body politic, partnership, or other group, entity, or organization."
+SECTION 10.2.(c) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+SEXUAL ASSAULT VICTIM RIGHTS
+SECTION 11.1.(a) Article 9 of Chapter 114 of the General Statutes is amended by
+adding a new section to read:
+"§ 114-66. Rights for victims of sexual assault.
+(a) Additional Rights. – In addition to any other rights provided by law, a person for
+whom a sexual assault evidence collection kit has been completed as part of a forensic medical
+examination has all of the following rights related to the sexual assault evidence collection kit:
+(1) The right to information of the testing status and location of the sexual assault
+evidence collection kit.
+(2) The right to receive written notification, upon request, from the appropriate
+law enforcement agency, of the intended destruction or disposal of the kit at
+least 60 days before the date of the intended destruction or disposal.
+(3) The right to further preservation of the sexual assault evidence collection kit
+in accordance with G.S. 15A-266.5A.
+The provisions of this subsection apply to both reported and unreported sexual assault
+examination kits as defined in G.S. 15A-266.5A.
+(b) Publishing Notice of Rights. – The Office of the Attorney General shall prepare and
+publish on its website a list of the rights of victims of sexual assault set forth in this section,
+Article 20A of Chapter 7B of the General Statutes, and Article 46 of Chapter 15A of the General
+Statutes. The list required by this subsection shall be in plain language that is easy to understand.
+Additionally, the Office of the Attorney General shall distribute copies of a written version of
+the list required under this subsection to hospitals located in the State to provide to every
+presenting victim of sexual assault. The Office of the Attorney General may update the list
+required under this subsection as necessary to reflect changes in the applicable law."
+SECTION 11.1.(b) No later than March 1, 2027, the Office of the Attorney General
+shall prepare and publish the list required under G.S. 114-66(b), as enacted by subsection (a) of
+this section.
+SECTION 11.1.(c) Subsection (a) of this section becomes effective March 1, 2027,
+and applies to sexual assault evidence collection kits in the possession of any hospital, law
+enforcement agency, or the Department of Public Safety on or after that date. The remainder of
+this section is effective when it becomes law.
+SENTENCING COMMISSION CHANGES
+SECTION 12.(a) G.S. 164-37 reads as rewritten:
+"§ 164-37. Membership; chairman; meetings; quorum.
+The Commission shall consist of 29 members as follows:
+…
+(19) A rehabilitated former prison inmate, to be appointed by the Chairman of the
+Commission.A person previously charged or convicted of a criminal offense
+House Bill 308-Ratified Page 7
+
+who is no longer subject to the jurisdiction of a court, to be appointed by the
+Chairman of the Commission.
+…
+The Commission shall have its initial meeting no later than September 1, 1990, at the call of
+the Chairman. The Commission shall meet a minimum of four regular meetings each year. The
+Commission may also hold special meetings at the call of the Chairman, or by any four members
+of the Commission, upon such notice and in such manner as may be fixed by the rules of the
+Commission. A majority of the members of the Commission shall constitute a quorum."
+SECTION 12.(b) G.S. 164-50 reads as rewritten:
+"§ 164-50. Annual report on implementation of Justice Reinvestment Project.
+The Judicial Department, through the North Carolina Sentencing and Policy Advisory
+Commission and the Department of Adult Correction, shall jointly conduct ongoing evaluations
+regarding the implementation of the Justice Reinvestment Act of 2011. The Commission shall
+present the first evaluation report to the Joint Legislative Oversight Committee on Justice and
+Public Safety and to the Chairs of the Senate and House of Representatives Appropriations
+Subcommittees on Justice and Public Safety by April 15 of each year."
+SECTION 12.(c) This section is effective when it becomes law.
+MODIFY TAKING INDECENT LIBERTIES WITH CHILDREN OFFENSE
+SECTION 13.(a) G.S. 14-202.1 reads as rewritten:
+"§ 14-202.1. Taking indecent liberties with children.
+(a) Taking Indecent Liberties with Children in the First Degree. – A person is guilty of
+taking indecent liberties with children if, being 16 years of age or more and at least five years
+older than the child in question, he either:
+(1) Willfully takes or attempts to take any immoral, improper, or indecent liberties with
+any child of either sex under the age of 16 years for the purpose of arousing or gratifying sexual
+desire; orin the first degree if the person is 16 years of age or more and at least five years older
+than the child in question and willfully commits or attempts to commit any lewd or lascivious act
+upon or with the body or any part or member of the body of any child of either sex less than 13
+years of age. Except as provided in subsection (e) of this section, violation of this subsection is a
+Class C felony.
+(2) Willfully commits or attempts to commit any lewd or lascivious act upon or with the
+body or any part or member of the body of any child of either sex under the age of 16 years.
+(b) Taking indecent liberties with children is punishable as a Class F felony.Taking
+Indecent Liberties with Children in the Second Degree. – A person is guilty of taking indecent
+liberties with children in the second degree if the person is 16 years of age or more and at least
+five years older than the child in question and willfully commits or attempts to commit any lewd
+or lascivious act upon or with the body or any part or member of the body of any child of either
+sex less than 16 years of age but at least 13 years of age. Except as provided in subsection (e) of
+this section, violation of this subsection is a Class D felony.
+(c) Taking Indecent Liberties with Children in the Third Degree. – A person is guilty of
+taking indecent liberties with children in the third degree if the person is 16 years of age or more
+and at least five years older than the child in question and willfully takes or attempts to take any
+immoral, improper, or indecent liberties with any child of either sex less than 13 years of age for
+the purpose of arousing or gratifying sexual desire. Except as provided in subsection (e) of this
+section, violation of this subsection is a Class E felony.
+(d) Taking Indecent Liberties with Children in the Fourth Degree. – A person is guilty of
+taking indecent liberties with children in the fourth degree if the person is 16 years of age or more
+and at least five years older than the child in question and willfully takes or attempts to take any
+immoral, improper, or indecent liberties with any child of either sex less than 16 years of age,
+Page 8 House Bill 308-Ratified
+
+but at least 13 years of age, for the purpose of arousing or gratifying sexual desire. Except as
+provided in subsection (e) of this section, violation of this subsection is a Class F felony.
+(e) Aggravated Taking Indecent Liberties with Children. – A person is guilty of
+aggravated taking indecent liberties with children if the person is 18 years of age or older,
+commits any of the offenses in this section, and was previously convicted of an offense requiring
+the person to register as a sex offender pursuant to Article 27A of this Chapter. A violation of
+this subsection is punishable as follows:
+(1) A Class B2 felony if the violation is for an offense under subsection (a) of this
+section.
+(2) A Class C felony if the violation is for an offense under either subsection (b),
+(c), or (d) of this section."
+SECTION 13.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+CREATE A CRIMINAL OFFENSE FOR ESCAPING FROM A JUVENILE JUSTICE
+FACILITY OR OFFICER
+SECTION 14.(a) Article 33 of Chapter 14 of the General Statutes is amended by
+adding a new section to read:
+"§ 14-256.2. Escape from juvenile detention facilities or officers.
+(a) Offense and Punishment. – If any person shall break any detention facility, holdover
+facility, or youth development center, being lawfully detained therein, or shall escape from the
+lawful custody of any employee, guard, or officer of the Division of Juvenile Justice of the
+Department of Public Safety, the person is guilty of a Class 1 misdemeanor, except that the person
+is guilty of a Class H felony if any of the following apply:
+(1) The person has been charged with a felony and has been committed to the
+facility pending trial or transfer to the State prison system.
+(2) The person is alleged to be within the jurisdiction of the juvenile court for an
+offense that would be a felony if committed by an adult and has been placed
+in secure custody.
+(3) The person has been adjudicated delinquent for an offense that would be a
+felony if committed by an adult and has been placed in secure custody or
+committed to the custody of the Division of Juvenile Justice and Delinquency
+Prevention for placement in a youth development center.
+(b) Definitions. – For purposes of this section, the terms "detention facility," "holdover
+facility," and "youth development center" are as defined in G.S. 7B-1501."
+SECTION 14.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+PROHIBIT CREATION AND DISTRIBUTION OF FICTITIOUS LICENSE PLATES
+SECTION 15.(a) G.S. 20-111, as amended by Section 43.10 of S.L. 2026-41, reads
+as rewritten:
+"§ 20-111. Violation of registration provisions.
+It shall be unlawful for any person to commit any of the following acts:
+(1) To drive a vehicle on a highway, or knowingly permit a vehicle owned by that
+person to be driven on a highway, when the vehicle is not registered with the
+Division in accordance with this Article or does not display a current
+registration plate. Violation of this subdivision is a Class 3 misdemeanor.
+(2) To display or cause or permit to be displayed or to have in possession an
+electronic notice of registration, certificate of title or registration number plate
+knowing the same to be fictitious or to have been canceled, revoked,
+suspended or altered, or to willfully display an expired license or registration
+House Bill 308-Ratified Page 9
+
+plate on a vehicle knowing the same to be expired. Violation of this
+subdivision is a Class 3 misdemeanor.
+(3) The giving, lending, or borrowing of a license plate for the purpose of using
+same on some motor vehicle other than that for which issued shall make the
+giver, lender, or borrower guilty of a Class 3 misdemeanor. Where license
+plate is found being improperly used, such plate or plates shall be revoked or
+canceled, and new license plates must be purchased before further operation
+of the motor vehicle.
+(4) To fail or refuse to surrender to the Division, upon demand, any title certificate
+or registration number plate which has been suspended, canceled or revoked
+as in this Article provided. Service of the demand shall be in accordance with
+G.S. 20-48.
+(5) To use a false or fictitious name or address in any application for the
+registration of any vehicle or for a certificate of title or for any renewal or
+duplicate thereof, or knowingly to make a false statement or knowingly to
+conceal a material fact or otherwise commit a fraud in any such application.
+A violation of this subdivision shall constitute a Class 1 misdemeanor.
+(6) To give, lend, sell or obtain a certificate of title for the purpose of such
+certificate being used for any purpose other than the registration, sale, or other
+use in connection with the vehicle for which the certificate was issued. Any
+person violating the provisions of this subdivision shall be guilty of a Class 2
+misdemeanor.
+(7) To manufacture, create, or give to another either with or without consideration
+a fictitious license plate. Any person violating the provisions of this
+subdivision shall be guilty of a Class 3 misdemeanor. For purposes of this
+subdivision, a "fictitious license plate" means a license plate of a size, shape,
+color, and design which is identical to that of a license plate issued by the
+Division."
+SECTION 15.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+EXPUNCTIONS RELATED TO LAW ENFORCEMENT CERTIFICATION
+SECTION 16.(a) G.S. 17C-13 reads as rewritten:
+"§ 17C-13. Pardons; expunctions.
+(a) When a person presents competent evidence that he has been granted an unconditional
+pardon of innocence for a crime in this State, any other state, or the United States, the
+Commission may not deny, suspend, or revoke that person's certification based solely on the
+commission of that crime or for an alleged lack of good moral character due to the commission
+of that crime.
+(b) Notwithstanding G.S. 15A-145.4 or G.S. 15A-145.5, the Commission may gain
+access to a person's felony conviction records, including those maintained by the Administrative
+Office of the Courts in its confidential files containing the names of persons granted expunctions.
+The Commission may deny, suspend, or revoke a person's certification based solely on that
+person's felony conviction, whether or not that conviction was expunged, unless the conviction
+was expunged pursuant to G.S. 15A-145.4 or G.S. 15A-145.8A.
+(c) Except as provided by this section, the Commission may deny, suspend, or revoke a
+person's certification based on commission of a crime regardless of whether the charge or
+conviction was expunged. Commission of the offense may be proven by testimony, documents,
+personnel files (including personnel investigation reports), criminal histories, and any other
+relevant evidence.
+Page 10 House Bill 308-Ratified
+
+(d) Unless an order of expunction was granted pursuant to G.S. 15A-145.4 or
+G.S. 15A-145.8A, consistent with this section, the Commission may deny, suspend, or revoke a
+person's certification based upon failure to disclose, recite, report, or acknowledge an expunged
+arrest, apprehension, charge, indictment, information, trial, or conviction."
+SECTION 16.(b) G.S. 17E-12 reads as rewritten:
+"§ 17E-12. Pardons; expunctions.
+(a) When a person presents competent evidence that the person has been granted an
+unconditional pardon of innocence for a crime in this State, any other state, or the United States,
+the Commission may not deny, suspend, or revoke that person's certification based solely on the
+commission of that crime or for alleged lack of good moral character due to the commission of
+that crime.
+(b) Notwithstanding G.S. 15A-145.4 or G.S. 15A-145.5, the Commission may gain
+access to a person's felony conviction records, including those maintained by the Administrative
+Office of the Courts in its confidential files containing the names of persons granted expunctions.
+The Commission may deny, suspend, or revoke a person's certification based solely on that
+person's felony conviction, whether or not that conviction was expunged, unless the conviction
+was expunged pursuant to G.S. 15A-145.4 or G.S. 15A-145.8A.
+(c) Except as provided by this section, the Commission may deny, suspend, or revoke a
+person's certification based on commission of a crime regardless of whether the charge or
+conviction was expunged. Commission of the offense may be proven by testimony, documents,
+personnel files (including personnel investigation reports), criminal histories, and any other
+relevant evidence."
+SECTION 16.(c) This section is effective when it becomes law.
+INCREASE PUNISHMENT FOR SECRET PEEPING OFFENSES IN WHICH THE
+VICTIM IS A MINOR
+SECTION 17.(a) G.S. 14-202, as amended by S.L. 2025-70, reads as rewritten:
+"§ 14-202. Secretly peeping into room occupied by another person.
+(a) Any Unless covered under some provision of law providing greater punishment, any
+person who shall peep secretly into any room occupied by another person shall be guilty of a
+Class 1 misdemeanor.
+…
+(b) The following definitions apply in this section:
+(1) Custody. – As defined in G.S. 14-27.31.
+(2) Minor. – An individual who is less than 18 years of age.
+(1)(3) Photographic image. – Any photograph or photographic reproduction, still or
+moving, or any videotape, motion picture, or live television transmission, or
+any digital image of any individual.
+(2)(4) Private area of an individual. – The naked or undergarment clad genitals,
+pubic area, buttocks, or female breast of that individual.
+(3)(5) Room. – Includes, but is not limited to, a bedroom, a rest room, a bathroom, a
+shower, a dressing room, a dressing stall, a cubicle, or other similar area
+designed to provide privacy.
+(4)(6) Under circumstances in which that individual has a reasonable expectation of
+privacy. – Means either of the following:
+a. Circumstances in which a reasonable person would believe that he or
+she could disrobe in privacy, without being concerned that a
+photographic image of a private area of the individual was being
+created.
+House Bill 308-Ratified Page 11
+
+b. Circumstances in which a reasonable person would believe that a
+private area of the individual would not be visible to the public,
+regardless of whether that person is in a public or private place.
+…
+(f) Any Unless covered under some provision of law providing greater punishment, any
+person who, for the purpose of arousing or gratifying the sexual desire of any person, secretly or
+surreptitiously uses or installs in a room any device that can be used to create a photographic
+image with the intent to capture the image of another without their consent shall be guilty of a
+Class I felony.
+(g) Any Unless covered under some provision of law providing greater punishment, any
+person who knowingly possesses a photographic image that the person knows, or has reason to
+believe, was obtained in violation of this section shall be guilty of a Class I felony.
+(h) Any Unless covered under some provision of law providing greater punishment, any
+person who disseminates or allows to be disseminated images that the person knows, or should
+have known, were obtained as a result of the violation of this section shall be guilty of a Class H
+felony if the dissemination is without the consent of the person in the photographic image.
+(i) Notwithstanding any other provision of this section, the following punishments apply:
+(1) Any person who commits a violation of this section in which the victim is a
+minor shall be guilty of an offense that is one class higher than the offense
+committed. If the offense committed is a Class A1 misdemeanor, the person
+shall be guilty of a Class I felony.
+(2) Any person who commits a violation of this section (i) in which the victim is
+a minor and (ii) while having custody of the minor victim shall be guilty of an
+offense two classes higher than the offense committed. If the offense
+committed is a Class 1 misdemeanor, the person shall be guilty of a Class I
+felony. If the offense committed is a Class A1 misdemeanor, the person shall
+be guilty of a Class H felony.
+(3) A second or subsequent felony conviction under this section shall be punished
+as though convicted of an offense one class higher. A second or subsequent
+conviction for a Class 1 misdemeanor shall be punished as a Class A1
+misdemeanor. A second or subsequent conviction for a Class A1 misdemeanor
+shall be punished as a Class I felony. An enhancement imposed pursuant to
+this subdivision shall apply in addition to any other enhancement imposed
+under this subsection.
+…."
+SECTION 17.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+INCREASE PUNISHMENT FOR DISRUPTING, DISTURBING, OR INTERFERING
+WITH A RELIGIOUS SERVICE OR ASSEMBLY
+SECTION 18.(a) G.S. 14-288.4 reads as rewritten:
+"§ 14-288.4. Disorderly conduct.
+(a) Disorderly conduct is a public disturbance intentionally caused by any person who
+does any of the following:
+…
+(7) Except as provided in subdivision (8) of this subsection, disrupts, disturbs, or
+interferes with a religious service or assembly or engages in conduct which
+disturbs the peace or order at any religious service or assembly.
+(8) Engages in conduct with the intent to impede, disrupt, disturb, or interfere
+with the orderly administration of any funeral, memorial service, or family
+processional to the funeral or memorial service, including a military funeral,
+Page 12 House Bill 308-Ratified
+
+service, or family processional, or with the normal activities and functions
+occurring in the facilities or buildings where a funeral or memorial service,
+including a military funeral or memorial service, is taking place. Any of the
+following conduct that occurs within two hours preceding, during, or within
+two hours after a funeral or memorial service shall constitute disorderly
+conduct under this subdivision:
+a. Displaying, within 500 feet of the ceremonial site, location being used
+for the funeral or memorial, or the family's processional route to the
+funeral or memorial service, any visual image that conveys fighting
+words or actual or imminent threats of harm directed to any person or
+property associated with the funeral, memorial service, or processional
+route.
+b. Uttering, within 500 feet of the ceremonial site, location being used
+for the funeral or memorial service, or the family's processional route
+to the funeral or memorial service, loud, threatening, or abusive
+language or singing, chanting, whistling, or yelling with or without
+noise amplification in a manner that would tend to impede, disrupt,
+disturb, or interfere with a funeral, memorial service, or processional
+route.
+c. Attempting to block or blocking pedestrian or vehicular access to the
+ceremonial site or location being used for a funeral or memorial.
+As used in this section the term "building or facility" includes the surrounding grounds and
+premises of any building or facility used in connection with the operation or functioning of such
+building or facility.
+(b) Except as provided in subsection (c) subsections (c) and (c1) of this section, any
+person who willfully engages in disorderly conduct is guilty of a Class 2 misdemeanor.
+(c) A person who commits a violation of subdivision (7) of subsection (a) of this section
+is guilty of:
+(1) A Class 1 misdemeanor for a first offense.
+(2) A Class H felony for a second or subsequent offense.
+(c1) A person who commits a violation of subdivision (8) of subsection (a) of this section
+is guilty of:
+(1) A Class 1 misdemeanor for a first offense.
+(2) A Class I felony for a second offense.
+(3) A Class H felony for a third or subsequent offense."
+SECTION 18.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+PROVISIONS RELATING TO MAGISTRATES' REQUIREMENT TO EXPLAIN A
+FINDING OF NO PROBABLE CAUSE IN IMPLIED CONSENT CASES
+SECTION 20.(a) G.S. 15A-511 is amended by adding a new subsection to read:
+"(c1) Written Findings for Implied Consent Offense. – If the magistrate determines there is
+no probable cause for an implied consent offense, as defined in G.S. 20-16.2, the magistrate shall
+provide a written explanation on a form approved by the Administrative Office of the Courts
+which shall contain, at a minimum, all of the following:
+(1) When performed, the result of any alcohol or other impairing substance
+screening test.
+(2) When performed, the results of any standardized field sobriety tests.
+(3) When performed, the results of any drug recognition expert evaluation.
+(4) When available, the alcohol concentration or the fact that the driver refused
+the implied consent test.
+House Bill 308-Ratified Page 13
+
+(5) Whether a blood sample for analysis was obtained from the defendant.
+(6) The element or elements of the offense charged that the magistrate believes
+are missing that led to the determination that probable cause did not exist.
+(7) The signature of the magistrate.
+A copy of the form required by this subsection shall be sent to the head of the law enforcement
+agency that employed the charging officer, and to the chief district court judge and district
+attorney for the judicial district, and filed with the court. The Administrative Office of the Courts
+shall electronically record this data in its database and make it available upon request."
+SECTION 20.(b) This section becomes effective March 1, 2027, and applies to
+initial appearances on or after that date.
+PROVISIONS RELATING TO PROHIBITING TRANSPORTATION NETWORK
+COMPANY (TNC) DRIVERS FROM DRIVING AFTER CONSUMING ALCOHOL
+AND PROVIDING FOR EDUCATION FOR TNC DRIVERS
+SECTION 21.(a) G.S. 20-17(a) is amended by adding a new subdivision to read:
+"(13a) A second or subsequent conviction, as defined in G.S. 20-138.2B(d), of
+driving a TNC service vehicle after consuming alcohol under
+G.S. 20-138.2B."
+SECTION 21.(b) G.S. 20-138.2B reads as rewritten:
+"§ 20-138.2B. Operating a school bus, school activity bus, child care vehicle, ambulance,
+other EMS vehicle, firefighting vehicle, or law enforcement vehicle vehicle, or
+TNC service vehicle after consuming alcohol.
+(a) Offense. – A person commits the offense of operating a school bus, school activity
+bus, child care vehicle, ambulance, other emergency medical services vehicle, firefighting
+vehicle, or law enforcement vehicle vehicle, or TNC service vehicle after consuming alcohol if
+the person drives a school bus, school activity bus, child care vehicle, ambulance, other
+emergency medical services vehicle, firefighting vehicle, or law enforcement vehicle vehicle, or
+TNC service vehicle upon any highway, any street, or any public vehicular area within the State
+while consuming alcohol or while alcohol remains in the person's body. This section does not
+apply to law enforcement officers acting in the course of, and within the scope of, their official
+duties. For purposes of this section, the term "TNC service vehicle" means a motor vehicle being
+operated for the purpose of providing a TNC service, as that term is defined in G.S. 20-280.1.
+…."
+SECTION 21.(c) G.S. 20-280.6 reads as rewritten:
+"§ 20-280.6. Background checks.
+(a) Prior to permitting an individual to act as a TNC driver, the transportation network
+company must do all of the following:
+…
+(4) Require the individual to agree in writing that the individual will not act as a
+TNC driver while consuming alcohol or at any time while the driver has
+remaining in the driver's body any alcohol or controlled substance previously
+consumed. This subdivision does not apply to any controlled substance that
+was lawfully obtained and taken in therapeutically appropriate amounts.
+…
+(c) The transportation network company must not permit an individual to act as a TNC
+driver if any of the following apply:
+…
+(2) Has been convicted within the past seven years of driving under the influence
+of drugs or alcohol, fraud, sexual offenses, use of a motor vehicle to commit
+a felony, or a crime involving property damage, theft, acts of violence, or acts
+of terror.
+Page 14 House Bill 308-Ratified
+
+(2a) Has been convicted within the past seven years of a second or subsequent
+conviction, as defined in G.S. 20-138.2B(d), of driving a TNC service vehicle
+after consuming alcohol under G.S. 20-138.2B.
+…."
+SECTION 21.(d) Transportation network companies (TNCs) shall notify all TNC
+drivers providing TNC services at the time of the effective date of this section of the requirement
+set forth in G.S. 20-280.6(a)(4), as enacted by subsection (c) of this section. A TNC shall not
+permit an individual subject to this subsection to act as a TNC driver if the individual does not
+comply with the requirement set forth in G.S. 20-280.6(a)(4) by no later than 12 months from the
+effective date of this section.
+SECTION 21.(e) Subsections (a) and (b) of this section become effective March 1,
+2027, and apply to offenses committed on or after that date. The remainder of this section
+becomes effective March 1, 2027.
+PROVISIONS RELATED TO TRANSPARENCY IN COURT PROCEEDINGS
+INVOLVING IMPAIRED DRIVERS
+SECTION 22. Section 33 of S.L. 2006-253, as amended by Section 5 of S.L.
+2007-493, reads as rewritten:
+"SECTION 33. Section 6 becomes effective August 21, 2006, and applies to hearings held
+on or after that date. Sections 20.1, 20.2, and the requirement that the Administrative Office of
+the Courts electronically record certain data contained in subsection (c) of G.S. 20-138.4, as
+amended by Section 19 of this act, become effective after the next rewrite of the superior court
+clerks system by the Administrative Office of the Courts. March 1, 2027. Section 22.4 becomes
+effective December 1, 2006. The remainder of this act becomes effective December 1, 2006, and
+applies to offenses committed on or after that date."
+REMOVAL OF PROVISIONS RELATING TO SPEEDING TO ELUDE ARREST
+EVIDENCE
+SECTION 23.(a) G.S. 20-141.5 reads as rewritten:
+"§ 20-141.5. Speeding to elude arrest; seizure and sale of vehicles.
+(a) It shall be unlawful for any person to operate a motor vehicle on a street, highway, or
+public vehicular area while fleeing or attempting to elude a law enforcement officer who is in the
+lawful performance of his duties. Except as provided in subsection (b) of this section, violation
+of this section shall be a Class 1 misdemeanor.
+(b) If two or more of the following aggravating factors are present at the time the violation
+occurs, violation of this section shall be a Class H felony.
+(1) Speeding in excess of 15 miles per hour over the legal speed limit.
+(2) Gross impairment of the person's faculties while driving due to:
+a. Consumption of an impairing substance; or
+b. A blood alcohol concentration of 0.14 or more within a relevant time
+after the driving.
+(3) Reckless driving as proscribed by G.S. 20-140.
+(4) Negligent driving leading to an accident causing:
+a. Property damage in excess of one thousand dollars ($1,000); or
+b. Personal injury.
+(5) Driving when the person's drivers license is revoked.
+(6) Driving in excess of the posted speed limit, during the days and hours when
+the posted limit is in effect, on school property or in an area designated as a
+school zone pursuant to G.S. 20-141.1, or in a highway work zone as defined
+in G.S. 20-141(j2).
+(7) Passing a stopped school bus as proscribed by G.S. 20-217.
+House Bill 308-Ratified Page 15
+
+(8) Driving with a child under 12 years of age in the vehicle.
+(b1) When a violation of subsection (a) of this section is the proximate cause of the death
+of any person, the person violating subsection (a) of this section shall be guilty of a Class H
+felony. When a violation of subsection (b) of this section is the proximate cause of the death of
+any person, the person violating subsection (b) of this section shall be guilty of a Class E felony.
+(c) Whenever evidence is presented in any court or administrative hearing of the fact that
+a vehicle was operated in violation of this section, it shall be prima facie evidence that the vehicle
+was operated by the person in whose name the vehicle was registered at the time of the violation,
+according to the Division's records. If the vehicle is rented, then proof of that rental shall be prima
+facie evidence that the vehicle was operated by the renter of the vehicle at the time of the
+violation.
+(d) The Division shall suspend, for up to one year, the drivers license of any person
+convicted of a misdemeanor under this section. The Division shall revoke, for two years, the
+drivers license of any person convicted of a felony under this section if the person was convicted
+on the basis of the presence of two of the aggravating factors listed in subsection (b) of this
+section. The Division shall revoke, for three years, the drivers license of any person convicted of
+a felony under this section if the person was convicted on the basis of the presence of three or
+more aggravating factors listed in subsection (b) of this section. In the case of a first felony
+conviction under this section where only two aggravating factors were present, the licensee may
+apply to the sentencing court for a limited driving privilege after a period of 12 months of
+revocation, provided the operator's license has not also been revoked or suspended under any
+other provision of law. A limited driving privilege issued under this subsection shall be valid for
+the period of revocation remaining in the same manner and under the terms and conditions
+prescribed in G.S. 20-16.1(b). If the person's license is revoked under any other statute, the
+limited driving privilege issued pursuant to this subsection is invalid.
+(e) When the probable cause of the law enforcement officer is based on the prima facie
+evidence rule set forth in subsection (c) above, the officer shall make a reasonable effort to
+contact the registered owner of the vehicle prior to initiating criminal process.
+(f) Each law enforcement agency shall adopt a policy applicable to the pursuit of fleeing
+or eluding motorists. Each policy adopted pursuant to this subsection shall specifically include
+factors to be considered by an officer in determining when to initiate or terminate a pursuit. The
+Attorney General shall develop a model policy or policies to be considered for use by law
+enforcement agencies.
+(g) through (j) Repealed by Session Laws 2013-243, s. 6, effective December 1, 2013,
+and applicable to offenses committed on or after that date.
+(k) If a person is convicted of a violation of subsection (b) or (b1) of this section, the
+motor vehicle that was driven by the defendant at the time the defendant committed the offense
+of felony speeding to elude arrest becomes property subject to forfeiture in accordance with the
+procedure set out in G.S. 20-28.2, 20-28.3, 20-28.4, and 20-28.5."
+SECTION 23.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+ADD RECOGNITION OF MILITARY-ISSUED PROTECTIVE ORDERS AS A
+CRIMINAL VIOLATION
+SECTION 24.(a) G.S. 50B-1 reads as rewritten:
+"§ 50B-1. Domestic violence; definition.
+(a) Domestic violence means the commission of one or more of the following acts upon
+an aggrieved party or upon a minor child residing with or in the custody of the aggrieved party
+by a person with whom the aggrieved party has or has had a personal relationship, but does not
+include acts of self-defense:
+(1) Attempting to cause bodily injury, or intentionally causing bodily injury; or
+Page 16 House Bill 308-Ratified
+
+(2) Placing the aggrieved party or a member of the aggrieved party's family or
+household in fear of imminent serious bodily injury or continued harassment,
+as defined in G.S. 14-277.3A, that rises to such a level as to inflict substantial
+emotional distress; or
+(3) Committing any act defined in G.S. 14-27.21 through G.S. 14-27.33.
+(b) For purposes of this section, the term "personal relationship" means a relationship
+wherein the parties involved:
+(1) Are current or former spouses;
+(2) Are persons of opposite sex who live together or have lived together;
+(3) Are related as parents and children, including others acting in loco parentis to
+a minor child, or as grandparents and grandchildren. For purposes of this
+subdivision, an aggrieved party may not obtain an order of protection against
+a child or grandchild under the age of 16;
+(4) Have a child in common;
+(5) Are current or former household members;
+(6) Are persons of the opposite sex who are in a dating relationship or have been
+in a dating relationship. For purposes of this subdivision, a dating relationship
+is one wherein the parties are romantically involved over time and on a
+continuous basis during the course of the relationship. A casual acquaintance
+or ordinary fraternization between persons in a business or social context is
+not a dating relationship.
+(c) As used in this Chapter, the term "protective order" includes any order entered
+pursuant to this Chapter upon hearing by the court or consent of the parties.
+(d) As used in this Chapter, the term "military protective order" means a protective order
+issued in accordance with 10 U.S.C. § 1567 by a commanding officer in the Armed Forces of the
+United States or the National Guard of any state against a person under that officer's command."
+SECTION 24.(b) G.S. 50B-2(c) reads as rewritten:
+"(c) Ex Parte Orders. –
+(1) Prior to the hearing, if it clearly appears to the court from specific facts shown,
+that there is a danger of acts of domestic violence against the aggrieved party
+or a minor child, the court may enter orders as it deems necessary to protect
+the aggrieved party or minor children from those acts. The existence of a
+verifiable order of protection issued previously or from another jurisdiction,
+including a military protective order, may be considered evidence of the
+potential for future danger of acts of domestic violence against the aggrieved
+party or a minor child.
+…."
+SECTION 24.(c) G.S. 50B-4.1 reads as rewritten:
+"§ 50B-4.1. Violation of valid protective order.
+(a) Except as otherwise provided by law, a person who knowingly violates a valid
+protective order entered pursuant to this Chapter or who knowingly violates a valid protective
+order entered by the courts of another state or the courts of an Indian tribe tribe, or a valid military
+protective order, shall be guilty of a Class A1 misdemeanor.
+(b) A law enforcement officer shall arrest and take a person into custody, with or without
+a warrant or other process, if the officer has probable cause to believe that the person knowingly
+has violated a valid protective order excluding the person from the residence or household
+occupied by a victim of domestic violence or directing the person to refrain from doing any or
+all of the acts specified in G.S. 50B-3(a)(9).
+(c) When a law enforcement officer makes an arrest under this section without a warrant,
+and the party arrested contests that the out-of-state order or the order issued by an Indian court
+remains in full force and effect, the party arrested shall be promptly provided with a copy of the
+House Bill 308-Ratified Page 17
+
+information applicable to the party which appears on the National Crime Information Center
+registry by the sheriff of the county in which the arrest occurs.
+(c1) When (i) a law enforcement officer has probable cause to believe that a person
+committed a violation of this section, (ii) that officer determines a military protective order
+entered into the National Crime Information Center registry was also issued against that person,
+and (iii) the officer has probable cause to believe that the person also violated the military
+protective order, the officer, or his or her employing agency, must notify the agency that entered
+the military protective order into the registry.
+…."
+SECTION 24.(d) This section becomes effective March 1, 2027, and applies to
+violations issued and offenses committed on or after that date.
+INCREASE OF FINES FOR FAILURE TO STOP FOR A SCHOOL BUS
+SECTION 25.(a) G.S. 20-217 reads as rewritten:
+"§ 20-217. Motor vehicles to stop for properly marked and designated school buses in
+certain instances; evidence of identity of driver.
+…
+(e) Except as provided in subsection (g) of this section, any person violating this section
+shall be guilty of a Class 1 misdemeanor and shall pay a minimum fine of five hundred dollars
+($500.00). one thousand dollars ($1,000). A person who violates subsection (a) of this section
+shall not receive a prayer for judgment continued under any circumstances.
+…
+(g) Any person who willfully violates subsection (a) of this section and strikes any person
+shall be guilty of a Class I felony and shall pay a minimum fine of one thousand two hundred
+fifty dollars ($1,250). four thousand five hundred dollars ($4,500). Any person who willfully
+violates subsection (a) of this section and strikes any person, resulting in the death of that person,
+shall be guilty of a Class H felony and shall pay a minimum fine of two thousand five hundred
+dollars ($2,500).seven thousand dollars ($7,000).
+…."
+SECTION 25.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+AMEND ADOPTION LAW TO FACILITATE E-FILING
+SECTION 27.(a) G.S. 48-2-304 reads as rewritten:
+"§ 48-2-304. Petition for adoption; content.
+(a) The original petition for adoption must be signed and verified by each petitioner, and
+the original and two exact or conformed copies petitioner and shall be filed with the clerk of
+court. The petition shall state:
+(1) Each petitioner's full name, current address, place of domicile if different from
+current address, and whether each petitioner has resided or been domiciled in
+this State for the six months immediately preceding the filing of the petition;
+(2) The marital status and gender of each petitioner;
+(3) The sex and, if known, the date and state or country of birth of the adoptee;
+(4) The full name by which the adoptee is to be known if the petition is granted;
+(5) That the petitioner desires and agrees to adopt and treat the adoptee as the
+petitioner's lawful child; and
+(6) If the adoptee is a minor or an adult who has been adjudicated incompetent, a
+description and estimate of the value of any property of the adoptee.
+…."
+SECTION 27.(b) G.S. 48-9-102 reads as rewritten:
+"§ 48-9-102. Records confidential and sealed.
+Page 18 House Bill 308-Ratified
+
+(a) All records created or filed in connection with an adoption, except the decree of
+adoption and the entry in the special proceedings index in the office of the clerk of court, and on
+file with or in the possession of the court, an agency, the State, a county, an attorney, or other
+provider of professional services, are confidential and may not be disclosed or used except as
+provided in this Chapter.
+(b) During a proceeding for adoption, records shall not be open to inspection by any
+person except upon an order of the court finding that disclosure is necessary to protect the interest
+of the adoptee.
+(c) When a decree of adoption becomes final, all records and all indices of records, except
+for the Special Proceedings Index, on file with the court, an agency, or this State shall be retained
+permanently and sealed. Sealed records shall not be open to inspection by any person except as
+otherwise provided in this Article.
+(d) All Copies of all records filed in connection with an adoption, including a copy of the
+petition giving the date of the filing of the original petition, the original of each consent and
+relinquishment, additional documents filed pursuant to G.S. 48-2-305, any report to the court,
+any additional documents submitted and orders entered, any orders of dismissal, and a copy of
+the final decree, adoption proceeding shall be sent made available by the clerk of superior court
+to the Division within 10 days after the appeal period for a decree of adoption has expired or 10
+days following the final disposition of an appeal pursuant to G.S. 48-2-607(b). The petition and
+final decree or order of dismissal shall be retained by the clerk.For purposes of this subsection,
+copies of the records may be made available through electronic transfer or by providing the
+Division with electronic access within the electronic filing and case management system.
+(d1) The Division, within 40 days after receipt of the record in subsection (d), shall conduct
+a limited review for the sole purpose of identifying any obvious error on the report to vital records
+that is prepared by the superior court clerk and to notify the clerk of the error. If the Division
+notifies the superior court clerk of an error in the report to vital records, then the clerk shall
+correct the report and return it to the Division within 10 days after receipt of the notice.
+(e) The Division shall, subject to the review in (d1), cause the papers and reports related
+to the proceeding to be permanently indexed and filed.
+(f) The Division shall, within 40 days after receiving it from the court, transmit a report
+of each adoption and any name change to the State Registrar Registrar, which may be transmitted
+electronically, if the adoptee was born in this State. In the case of an adoptee who was not born
+in this State, the Division shall, within 40 days after receiving it from the court, transmit the
+report and any name change to the appropriate official responsible for issuing birth certificates
+or their equivalent.
+(g) In any adoption, the State Registrar may, in addition to receiving the report from the
+Division, request a copy of the final order and any separate order of name change directly from
+the clerk of court."
+SECTION 27.(c) This section becomes effective February 1, 2027.
+CLARIFY HOW A RENTER-DEFENDANT APPELLANT MAINTAINS A STAY OF
+EXECUTION
+SECTION 28.(a) G.S. 42-34.1 reads as rewritten:
+"§ 42-34.1. Rent pending execution of judgment; post bond pending appeal.
+(a) If the judgment in district court is against the defendant appellant, it is sufficient to
+stay execution of the judgment during the 30-day time period for taking an appeal provided for
+in Rule 3 of the North Carolina Rules of Appellate Procedure if the defendant appellant posts a
+bond as provided in G.S. 42-34(b). No additional security under G.S. 1-292 is required. If the
+defendant appellant previously filed an undertaking after appeal of the magistrate's judgment and
+continues to pay periodic rent required by the prior undertaking after the judgment from the
+district court, the continued periodic payments toward this undertaking will satisfy this provision
+House Bill 308-Ratified Page 19
+
+and maintain the stay of execution during the 30-day time period for taking an appeal. If the
+defendant appellant fails to make rental payments as provided in the undertaking within five
+business days of the day rent is due under the terms of the residential rental agreement, the clerk
+of superior court shall, upon application of the plaintiff appellee, immediately issue a writ of
+possession, and the sheriff shall dispossess the defendant appellant as provided in G.S. 42-36.2.
+(a1) If the judgment in district court is against the defendant appellant and the defendant
+appellant does not appeal the judgment, the defendant appellant shall pay rent to the plaintiff for
+the time the defendant appellant remains in possession of the premises after the judgment is
+given. Rent shall be prorated if the judgment is executed before the day rent would become due
+under the terms of the lease. The clerk of court shall disburse any rent in arrears paid by the
+defendant appellant in accordance with a stipulation executed by all parties or, if there is no
+stipulation, in accordance with the judge's order.
+(b) If the judgment in district court is against the defendant appellant and the defendant
+appellant appeals the judgment, it is sufficient to stay execution of the judgment if the defendant
+appellant posts a bond as provided in G.S. 42-34(b). No additional security under G.S. 1-292 is
+required. If the defendant appellant previously filed an undertaking after appeal of the
+magistrate's judgment and continues to pay periodic rent required by the prior undertaking after
+the judgment from the district court, the continued periodic payments toward this undertaking
+will satisfy this provision and maintain the stay of execution during the appeal. If the defendant
+appellant fails to perfect the appeal or the appellate court upholds the judgment of the district
+court, the execution of the judgment shall proceed. The clerk of court shall not disburse any rent
+in arrears paid by the defendant appellant until all appeals have been resolved."
+SECTION 28.(b) This section becomes effective February 1, 2027, and applies to
+actions pending and filed on or after that date.
+MODIFY CERTAIN BOND REQUIREMENTS
+SECTION 29.(a) G.S. 28A-8-2 reads as rewritten:
+"§ 28A-8-2. Provisions of bond.
+A bond given pursuant to this Article shall be:
+(1) Payable to the State to the use of all persons interested in the estate; and
+(2) Conditioned that the personal representative giving the bond shall faithfully
+execute the trust reposed in the personal representative and obey all lawful
+orders of the clerk of superior court or other court touching the administration
+of the estate committed to the personal representative; and
+(3) In an amount not less than:
+a. One and one-fourth times the value of all personal property of the
+decedent when the bond is secured by a suretyship bond executed by
+a corporate surety company authorized by the Commissioner of
+Insurance to do business in this State, provided that the clerk of
+superior court, when the value of the personal property to be
+administered by the personal representative exceeds one hundred
+thousand dollars ($100,000), may accept bond in an amount equal to
+the value of the personal property plus ten percent (10%) thereof; or
+b. Double the value of all personal property of the decedent when the
+bond is secured by one of the methods provided in subdivision (4)b,
+(4)c or (4)d; such value of said personal property to be ascertained by
+the clerk of superior court by examination, on oath, of the applicant or
+of some other person determined by the clerk to be qualified to testify
+as to its value; and
+(4) Secured by one or more of the following:
+Page 20 House Bill 308-Ratified
+
+a. Suretyship bond executed, at the expense of the estate, by a corporate
+surety company authorized by the Commissioner of Insurance to do
+business in this State;
+b. Suretyship bond executed and justified upon oath before the clerk of
+superior court by two or more sufficient personal sureties each of
+whom shall reside in and own real estate in North Carolina and shall
+have assets with an aggregate value above encumbrances of not less
+than the amount of the penalty of the required bond;
+c. A first mortgage or first deed of trust in form approved by the
+administrative officer of the courts on real estate located in North
+Carolina:
+1. Executed by the owner, and conditioned on the performance of
+the obligations of the bond, and
+2. Containing a power of sale which, in the case of a mortgage, is
+exercisable by the clerk of superior court upon a breach of any
+condition thereof, or, in the case of a deed of trust, is
+exercisable by the trustee after notice by the clerk of superior
+court that a breach of condition has occurred.
+The clerk of superior court shall not accept such mortgage or deed of
+trust until it shall have been properly registered in the county or
+counties in which the real estate is located, and the clerk of superior
+court is satisfied that the real estate subject to the mortgage or deed of
+trust is worth the amount to be secured thereby, and that the mortgage
+or deed of trust is a first charge on said real estate. No such mortgage
+or deed of trust shall be cancelled or surrendered until the approval of
+the final account, unless substitution is permitted as provided in
+G.S. 28A-8-3(d).
+d. A deposit by the owner with the clerk of superior court of negotiable
+securities, of a kind permitted by law to be proper investments for
+fiduciaries exercising due care, having a fair market value determined
+by the clerk to be equal to the amount of the penalty of the bond. Such
+securities shall be properly endorsed, delivered to the clerk of superior
+court, and accompanied by a security agreement containing a power
+of sale authorizing the clerk of superior court to sell them in the event
+the person to whom letters are being issued commits a breach of any
+duty imposed upon that person by law in respect of that person's office.
+Such securities shall not be surrendered by the clerk of superior court
+to the owner until the approval of the final account, unless substitution
+is permitted as provided in G.S. 28A-8-3(d). For the purposes of
+determining the value of the assets of the personal sureties in
+subdivision (4)b, or the value of the real estate in subdivision (4)c, or
+the value of the negotiable securities in subdivision (4)d, the clerk of
+superior court may require a certificate of the value of such property
+by one or more persons not interested in the estate determined by the
+clerk to be qualified to certify such value."
+SECTION 29.(b) G.S. 35A-1230 reads as rewritten:
+"§ 35A-1230. Bond required before receiving property.
+Except as otherwise provided by G.S. 35A-1212.1 and G.S. 35A-1225(a), no general
+guardian or guardian of the estate shall be permitted to receive the ward's property until he has
+given sufficient surety, approved by the clerk, to account for and apply the same under the
+direction of the court, provided that if the guardian is a nonresident of this State and the value of
+House Bill 308-Ratified Page 21
+
+the property received exceeds one thousand dollars ($1,000) the surety shall be a bond under
+G.S. 35A-1231(a) executed by a duly authorized surety company, or secured by cash in an
+amount equal to the amount of the bond or by a mortgage executed under Chapter 109 Article 74
+of Chapter 58 of the General Statutes on real estate located in the county, the value of which,
+excluding all prior liens and encumbrances, shall be at least one and one-fourth times the amount
+of the bond; and further provided that the nonresident shall appoint a resident agent to accept
+service of process in all actions and proceedings with respect to the guardianship. The clerk shall
+not require a guardian of the person who is a resident of North Carolina to post a bond; the clerk
+may require a nonresident guardian of the person to post a bond or other security for the faithful
+performance of the guardian's duties. As provided in G.S. 53-159 and G.S. 53-366(a)(10), no
+bond is required of a bank or trust company licensed to do business in this State that has powers
+or privileges granted in the charter to serve as guardian."
+SECTION 29.(c) This section becomes effective February 1, 2027.
+AMEND DEFAULT JUDGMENT PROVISION IN DIVORCE PROCEEDINGS
+SECTION 30.(a) G.S. 50-10 reads as rewritten:
+"§ 50-10. Material facts found by judge or jury in divorce or annulment proceedings; when
+notice of trial not required; procedure same as ordinary civil actions.
+(a) Except as provided for in subsection (e) of this section, the material facts in every
+complaint asking for a divorce or for an annulment shall be deemed to be denied by the defendant,
+whether the same shall be actually denied by pleading or not, and no judgment shall be given in
+favor of the plaintiff in any such complaint until such facts have been found by a judge or jury.
+(b) Nothing herein shall require notice of trial to be given to a defendant who has not
+made an appearance in the action.
+(c) The determination of whether there is to be a jury trial or a trial before the judge
+without a jury shall be made in accordance with G.S. 1A-1, Rules 38 and 39.
+(d) The provisions of G.S. 1A-1, Rule 56, shall be applicable to actions for absolute
+divorce pursuant to G.S. 50-6, for the purpose of determining whether any genuine issue of
+material fact remains for trial by jury, but in the event the court determines that no genuine issue
+of material fact remains for trial by jury, the court must find the facts as provided herein. The
+court may enter a judgment of absolute divorce pursuant to the procedures set forth in G.S. 1A-1,
+Rule 56, finding all requisite facts from nontestimonial evidence presented by affidavit, verified
+motion or other verified pleading.
+(e) The clerk of superior court, upon request of the plaintiff, may enter judgment in cases
+in which the plaintiff's only claim against the defendant is for absolute divorce, or absolute
+divorce and the resumption of a former name, and the defendant has been defaulted for failure
+failed to appear, the defendant has answered admitting the allegations of the complaint, or the
+defendant has filed a waiver of the right to answer, and the defendant is not an infant or
+incompetent person."
+SECTION 30.(b) This section becomes effective February 1, 2027, and applies to
+actions for absolute divorce filed or pending on or after that date.
+REPEAL OBSOLETE PROVISION
+SECTION 31.(a) G.S. 7A-343.6 is repealed.
+SECTION 31.(b) This section becomes effective February 1, 2027.
+CLARIFY ASL INTERPRETER PAYMENTS
+SECTION 32.(a) G.S. 8B-8(a) reads as rewritten:
+"(a) An interpreter appointed under this Chapter is entitled to a reasonable fee for services,
+including waiting time, time reserved by the courts for the assignment, and reimbursement for
+necessary travel and subsistence expenses. The fee shall be fixed by the appointing authority who
+Page 22 House Bill 308-Ratified
+
+shall consider any fee schedule for interpreters established by the Department of Health and
+Human Services. Services, except that the Director of the Administrative Office of the Courts
+shall fix the fee for interpreters appointed to interpret proceedings in the General Court of Justice.
+Reimbursement for necessary travel and subsistence expenses shall be at rates provided by law
+for State employees generally."
+SECTION 32.(b) This section becomes effective February 1, 2027.
+CLARIFY CERTAIN FILINGS
+SECTION 33.(a) G.S. 7A-98(a) reads as rewritten:
+"(a) Any matter required or permitted to be supported, evidenced, established, or proved
+in writing under oath or affirmation may, if filed electronically pursuant to rules promulgated by
+the Supreme Court under G.S. 7A-49.5, in the General Court of Justice with like force and effect
+be supported, evidenced, established, or proved by an unsworn declaration in writing, subscribed
+by the declarant and dated, that the statement is true under penalty of perjury."
+SECTION 33.(b) G.S. 8C-1, Rule 803(6) reads as rewritten:
+"(6) Records of Regularly Conducted Activity. – A memorandum, report, record,
+or data compilation, in any form, of acts, events, conditions, opinions, or
+diagnoses, made at or near the time by, or from information transmitted by, a
+person with knowledge, if (i) kept in the course of a regularly conducted
+business activity and (ii) it was the regular practice of that business activity to
+make the memorandum, report, record, or data compilation, all as shown by
+the testimony of the custodian or other qualified witness, by affidavit or by
+document under seal under Rule 902 of the Rules of Evidence made by the
+custodian or witness, or by a certification that complies with 28 U.S.C. § 1746
+or G.S. 7A-98 made by the custodian or witness, unless the source of
+information or the method or circumstances of preparation indicate lack of
+trustworthiness. Authentication of evidence by affidavit shall be confined to
+the records of nonparties, and the proponent of that evidence shall give
+advance notice to all other parties of intent to offer the evidence with
+authentication by affidavit. The term "business" as used in this paragraph
+includes business, institution, association, profession, occupation, and calling
+of every kind, whether or not conducted for profit."
+SECTION 33.(c) This section becomes effective February 1, 2027.
+ALLOW IDS ATTORNEYS ELECTRONIC ACCESS TO FILES
+SECTION 34.(a) G.S. 7A-452(e) reads as rewritten:
+"(e) In cases in which an indigent person has entered notice of appeal and appellate
+counsel has been appointed by the Office of Indigent Defense Services, the clerk of superior
+court shall make a copy of the complete trial division file in the case, case available to any
+attorney of record which may be made available by electronic access within the electronic filing
+and case management system and make a copy of documentary exhibits and digital storage media
+containing exhibits upon request, and furnish those files and any requested documentary exhibits
+to the appointed attorney.request and furnish the requested documentary exhibits and digital
+storage media containing exhibits to the attorney of record."
+SECTION 34.(b) This section becomes effective February 1, 2027.
+MODIFY SAFEKEEPING STATUTE RELATED TO WILLS
+SECTION 35.(a) G.S. 31-11 reads as rewritten:
+"§ 31-11. Depositories in offices of clerks of superior court where living persons may file
+deposit wills.
+House Bill 308-Ratified Page 23
+
+(a) The clerk of the superior court in each county of North Carolina is required to keep a
+receptacle or depository in which any testator who desires to do so may deposit that testator's
+original paper will for safekeeping. The clerk is only authorized to receive the will from the
+testator, or an a testator's agent under a valid power of attorney, or an attorney for the testator.
+Once a testator has died, the clerk is not authorized to receive the will for the clerk's receptacle
+or depository from any agent or attorney for the testator.
+(b) The clerk shall, upon written request of the testator, or the duly authorized a testator's
+agent under a valid power of attorney, or an attorney for the testator, permit said will or testament
+to be withdrawn from said depository or receptacle at any time prior to the death of the testator.
+(c) While in the clerk's receptacle or depository, the contents of said will shall not be
+made public or open to the inspection of anyone other than the testator or the testator's duly
+authorized agent or attorney testator, a testator's agent under a valid power of attorney, or an
+attorney for the testator until the testator has died. Once the clerk has received proof of the
+testator's death, the clerk is authorized to allow the will to be made open to the inspection of any
+person interested in the testator's estate. The will shall remain in the clerk's receptacle or
+depository until the will is offered for probate.probate or filed with the clerk without probate.
+(d) The clerk is required to retain the original paper will until withdrawn, probated or
+filed in the deceased testator's estate file, or once 60 years have passed since the will was
+originally deposited with the clerk. If after 60 years the will has not been withdrawn or filed in
+the deceased testator's estate file, the clerk is authorized to comply with records retention rules
+for deposited wills set by the Director of the Administrative Office of the Courts."
+SECTION 35.(b) This section becomes effective February 1, 2027.
+CLARIFY THE USE OF SUMMONSES IN CAVEAT PROCEEDINGS
+SECTION 36.(a) G.S. 31-33(a) reads as rewritten:
+"(a) Upon the filing of a caveat, the clerk shall transfer the cause to the superior court for
+trial by jury. The caveat shall be served upon all interested parties in accordance with in a manner
+prescribed by G.S. 1A-1, Rule 4 of the Rules of Civil Procedure.Procedure, without issuance of
+a summons."
+SECTION 36.(b) This section becomes effective February 1, 2027.
+UPDATE SAFE BABIES COURT LANGUAGE TO ALLOW CHILDREN UP TO AGE 5
+TO PARTICIPATE
+SECTION 37.(a) G.S. 7B-536(a)(7) reads as rewritten:
+"(7) Safe babies court. – The innovative court program implementing a community
+engagement and systems change initiative focused on improving how the
+courts, department of social services, and related child-serving organizations
+work together to improve and expedite services for young families with at
+least one child who is no more than 3 5 years of age involved in juvenile
+actions alleging abuse, neglect, or dependency."
+SECTION 37.(b) This section becomes effective February 1, 2027.
+CLARIFY JURY COMMISSION APPOINTMENTS
+SECTION 38.(a) G.S. 9-1 reads as rewritten:
+"§ 9-1. Jury commission in each county; membership; selection; oath; terms; expenses of
+jury system.
+Not later than July 1, 1967, there shall be appointed in each county a jury commission of
+three members. One member of the commission shall be appointed by the senior regular resident
+superior court judge, one member by the clerk of superior court, and one member by the board
+of county commissioners. The appointees shall be qualified voters of the county, and shall serve
+for terms of two years. Appointees may be reappointed to successive terms. If an appointment is
+Page 24 House Bill 308-Ratified
+
+not made by September 1, the incumbent shall serve for an additional two-year term. A vacancy
+in the commission shall be filled in the same manner as the original appointment, for the
+unexpired term. Each commissioner shall take an oath or affirmation that, without favor or
+prejudice, he will honestly perform the duties of a member of the jury commission during his
+term of service. The compensation of commissioners shall be fixed by the board of county
+commissioners, and shall be paid from the general fund of the county. All expenses necessary to
+carry out the provisions of this Chapter and to administer the jury system, including all data
+processing, document processing, supplies, postage, and other similar expenses, except as
+otherwise provided in this Chapter, shall be paid from the general fund of the county, except that
+the clerk of superior court shall furnish clerical or other personnel assistance, as the commission
+may reasonably require."
+SECTION 38.(b) G.S. 9-2(a) reads as rewritten:
+"(a) It shall be the duty of the jury commission during every odd-numbered year to prepare
+a master list of prospective jurors qualified under this Chapter to serve in the biennium beginning
+on January 1 of the next year. Instead of providing a master list for an entire biennium, the
+commission may prepare a master list each year if the senior regular resident superior court judge
+requests in writing that it do so. In either event, the master list shall be completed no later than
+November 15."
+SECTION 38.(c) G.S. 20-43.4(a) reads as rewritten:
+"(a) The Commissioner of Motor Vehicles shall provide to each county jury commission
+an alphabetical list of all persons that the Commissioner has determined are residents of the
+county, who will be 18 years of age or older as of the first day of January of the following year,
+and licensed to drive a motor vehicle as of July 1 of each odd-numbered year, provided that if an
+annual master jury list is being prepared under G.S. 9-2(a), the list to be provided to the county
+jury commission shall be updated and provided annually. This list shall be provided no later than
+September 1."
+SECTION 38.(d) This section becomes effective February 1, 2027.
+CLARIFY THE APPLICATION OF LIMITATIONS ON COMPENSATIONS FOR
+SERVICES RELATED TO VETERANS' BENEFITS MATTERS
+SECTION 39.(a) G.S. 143B-1278(e) reads as rewritten:
+"(e) Exclusions. – Nothing in this section shall apply to attorneys who are licensed to
+practice in the State of North Carolina. In addition, nothing in this section shall be construed to
+apply to, limit, or expand the requirements imposed on agents, attorneys, or other representatives
+accredited and regulated by the United States Department of Veterans Affairs or the North
+Carolina Department of Military and Veterans Affairs."
+SECTION 39.(b) This section becomes effective February 1, 2027.
+MAKE CERTAIN CHANGES RELATED TO JUVENILE COURT RECORDS
+SECTION 40.(a) G.S. 7B-2901(a) reads as rewritten:
+"(a) The clerk shall maintain a complete record of all juvenile cases filed in the clerk's
+office alleging abuse, neglect, or dependency. The records shall be withheld from public
+inspection and, except as provided in this subsection, may be examined only by order of the
+court. Nothing in this section shall be interpreted or construed to prevent the presiding district
+court judge or designated judicial court staff from inspecting confidential juvenile court records
+for purposes of discharging any obligation under this Chapter. The record shall include the
+summons, petition, custody order, court order, written motions, the electronic or mechanical
+recording of the hearing, and other papers filed in the proceeding. The recording of the hearing
+shall be reduced to a written transcript only when notice of appeal has been timely given. given
+and shall be copied electronically or mechanically, only by order of the court. After the time for
+appeal has expired with no appeal having been filed, the recording of the hearing may be erased
+House Bill 308-Ratified Page 25
+
+or destroyed upon the written order of the court or in accordance with a retention schedule
+approved by the Director of the Administrative Office of the Courts and the Department of
+Natural and Cultural Resources under G.S. 121-5(c).
+The following persons may examine the juvenile's record maintained pursuant to this
+subsection and obtain copies of written parts of the record without an order of the court:
+(1) The person named in the petition as the juvenile;
+(2) The guardian ad litem;
+(3) The county department of social services; and
+(4) The juvenile's parent, guardian, or custodian, or the attorney for the juvenile
+or the juvenile's parent, guardian, or custodian.
+Persons not authorized to examine the juvenile's court record without a court order and
+seeking information contained in a juvenile court file or court record may file a written motion
+in the cause setting out why the information is needed. The movant shall not be considered a
+party to the action solely by virtue of filing a motion under this section or participating in
+proceedings on the motion. A district court judge, after providing the parties to the juvenile
+proceeding for which the records are sought with reasonable notice and an opportunity to be
+heard, may issue an order to disclose information in the juvenile court record upon finding that
+the order is appropriate under the circumstances and in the best interest of the juvenile that is the
+subject of the juvenile proceeding for which the records are sought or necessary for the protection
+of the public. This subsection shall not be construed to relieve any court of its duty to conduct
+hearings and make findings that may be required for the release of certain information in the
+juvenile court record under any applicable State or federal law, to include 42 C.F.R. Part 2."
+SECTION 40.(b) G.S. 7B-3506 reads as rewritten:
+"§ 7B-3506. Costs of court.court and confidentiality of court records.
+The court may tax the costs of the proceeding to any party or may, for good cause, order the
+costs remitted.
+The clerk may collect costs for furnishing to the petitioner a certificate of emancipation which
+shall recite the name of the petitioner and the fact of the petitioner's emancipation by court decree
+and shall have the seal of the clerk affixed thereon. Court records made in all proceedings
+pursuant to this Article are confidential and are not open to public inspection, except the
+certificate of emancipation shall not be confidential. The petitioner; petitioner's attorney; an
+appointed guardian ad litem; petitioner's parent, guardian, or custodian; and attorney of the
+petitioner's parent, guardian, or custodian may examine and obtain copies of the written parts of
+the court record without an order of the court."
+SECTION 40.(c) This section becomes effective February 1, 2027.
+CHANGE EFFECTIVE DATE FOR JUDICIAL ACCESS TO EXPUNCTION RECORDS
+SECTION 41.(a) Notwithstanding Section 2 of S.L. 2017-195, G.S. 15A-151(a)(1)
+applies to all petitions granted under Article 5 of Chapter 15A of the General Statutes that are
+maintained by the Administrative Office of the Courts.
+SECTION 41.(b) This section becomes effective February 1, 2027.
+CHANGE "EXECUTIVE SECRETARY" TO "EXECUTIVE DIRECTOR" IN
+CONFERENCE STATUTE
+SECTION 42.(a) G.S. 7A-808 reads as rewritten:
+"§ 7A-808. Executive secretary; director; clerical support.
+The Conference may employ an executive secretary director and any necessary supporting
+staff to assist it in carrying out its duties."
+SECTION 42.(b) This section becomes effective February 1, 2027.
+CLARIFY APPEAL FILING LANGUAGE
+Page 26 House Bill 308-Ratified
+
+SECTION 43.(a) G.S. 163-127.6(b) reads as rewritten:
+"(b) Appeals from Statewide Panel. – The decision of a panel created under
+G.S. 163-127.3(3) may be appealed as of right to the Court of Appeals by any of the following:
+(1) The challenger.
+(2) A candidate adversely affected by the panel's decision.
+Appeal must be taken within two business days after the panel files the written decision. The
+written appeal must be delivered electronically filed, delivered, or deposited in the mail to the
+Court of Appeals as provided by the rules of appellate procedure by the end of the second
+business day after the written decision was filed by the panel."
+SECTION 43.(b) This section becomes effective February 1, 2027.
+MODIFY ROTATION OF SUPERIOR COURT JUDGES
+SECTION 45.(a) G.S. 7A-47.3 is amended by adding a new subsection to read:
+"(a1) In making assignment of the judges of the superior court for a district consisting of at
+least one county with a population over 1,000,000 according to the most recent federal decennial
+census, the Chief Justice of the Supreme Court shall include superior court judges from (i) other
+districts in that same judicial division and (ii) districts from any judicial division adjacent to the
+division with the district consisting of at least one county with a population over 1,000,000. A
+superior court judge from a district in an adjacent judicial division may only be assigned under
+the authorization set forth in this subsection one six-month term every five years. The purpose of
+this subsection is to more evenly spread the burden placed on smaller judicial districts from
+having judges who were elected for those districts holding court mostly in other judicial districts
+consisting of larger counties. Nothing in this subsection shall be construed to limit the authority
+of the Chief Justice of the Supreme Court under Article IV, Section 11 of the North Carolina
+Constitution to assign superior court judges to sessions or cases as necessary to balance the
+number of judges assigned in each division and to administer the courts and effectuate the
+principle of rotation among the various districts of a judicial division."
+SECTION 45.(b) This section becomes effective July 1, 2027, and applies to
+rotations on or after that date.
+AOC AND IDS REPORTS AND RECOMMENDATIONS
+SECTION 46.(a) No later than October 1, 2027, the Administrative Office of the
+Courts, in consultation with the Office of Indigent Defense Services, shall report to the Joint
+Legislative Oversight Committee on Justice and Public Safety on processes to enforce correction
+of errors in global party records in Enterprise Justice and update records of civil judgments owed
+to the State of North Carolina.
+SECTION 46.(b) No later than October 1, 2027, the Administrative Office of the
+Courts, in consultation with the Office of Indigent Defense Services, shall identify any potential
+legislative changes that would facilitate speedy correction of erroneous court records and to
+enforce requirement of judicial finding of indigency prior to appointment of counsel.
+SECTION 46.(c) The Office of Indigent Defense Services (IDS) shall (i) study the
+location of duty stations for employees of the Office of Capital Defender, (ii) review utilization
+of all leased office space by all IDS employees with a duty station in Durham, North Carolina,
+and (iii) report to the Joint Legislative Oversight Committee on Justice and Public Safety no later
+than October 1, 2027, on any cost-savings that might be attained by reducing footprint of leased
+office space.
+SECTION 46.(d) This section becomes effective February 1, 2027.
+TECHNICAL CORRECTIONS TO THE ESTATE PLANNING STATUTES
+SECTION 47.1.(a) G.S. 30-3.4 reads as rewritten:
+"§ 30-3.4. Procedure for determining the elective share.
+House Bill 308-Ratified Page 27
+
+…
+(e1) Procedure. – The verified petition shall be filed by the clerk upon payment of the costs
+assessed in G.S. 7A-307. An elective share proceeding shall be an estate proceeding and shall be
+conducted in accordance with the procedures of Article 2 of Chapter 28A of the General Statutes,
+except as modified or supplemented by the following:
+(1) Upon the filing of the verified petition, the petition shall be served upon the
+personal representative in accordance with G.S. 1A-1, Rule 4 of the Rules of
+Civil Procedure, without issuance of a summons. The petition shall also be
+served on all responsible persons as those persons become known to the
+petitioner in accordance with G.S. 1A-1, Rule 4 of the Rules of Civil
+Procedure, without issuance of a summons. The failure to serve the petition
+for elective share on the personal representative or any other person within the
+six-month period described in subsection (b) of this section shall not render
+the claim for elective share as being untimely filed.
+(2) After service under subdivision (1) of this subsection, the petitioner, the
+personal representative, or any other party may cause notice of a hearing
+before the clerk to be served upon all parties in accordance with G.S. 1A-1,
+Rule 5 of the Rules of Civil Procedure. At the hearing, the clerk may set
+deadlines as to the gathering and sharing of information concerning total net
+assets and may determine any other relevant procedural matters.The petition
+shall also be served on all responsible persons as such persons become known
+to the petitioner in accordance with G.S. 1A-1, Rule 4 of the Rules of Civil
+Procedure, with issuance of a summons. The summons and the claims in the
+petition shall relate back to the date of the filing of the petition. The
+requirement that a summons be issued within five days of the filing of the
+petition as set forth in G.S. 1A-1, Rule 4(a) of the Rules of Civil Procedure,
+shall not apply.
+(3) Within 30 days following the entry of an order resulting from the hearing
+described in subdivision (2) of this subsection, any party who was present at
+the hearing may file a responsive pleading to the petition; provided, however,
+that failure to respond to any averment or claim in the petition shall not be
+deemed an admission of that averment or claim. An extension of time to file
+a responsive pleading to the petition may be granted as provided by G.S. 1A-1,
+Rule 6 of the Rules of Civil Procedure.The failure to serve the petition for
+elective share on the personal representative or any other person within the
+six-month period of limitations set forth in subsection (b) of this section shall
+not render the claim for elective share as being untimely filed.
+(4) After service under subdivision (1) of this subsection, the petitioner, the
+personal representative, or any other party may cause notice of a hearing
+before the clerk to be served upon all parties in accordance with G.S. 1A-1,
+Rule 5 of the Rules of Civil Procedure. At the hearing, the clerk may set
+deadlines as to the gathering and sharing of information concerning total net
+assets and determine any other relevant procedural matters.
+(5) Within 30 days following the entry of an order resulting from the hearing, any
+party who was present at the hearing may file a responsive pleading to the
+elective share petition, provided, however, that failure to respond to any
+averment or claim of the elective share petition shall not be deemed an
+admission of that averment or claim. An extension of time to file a responsive
+pleading to the petition may be granted as provided by G.S. 1A-1, Rule 6 of
+the Rules of Civil Procedure.
+…."
+Page 28 House Bill 308-Ratified
+
+SECTION 47.1.(b) This section becomes effective February 1, 2027, and applies to
+claims for elective share filed on or after that date.
+SECTION 47.2.(a) G.S. 30-15(f) reads as rewritten:
+"(f) A proceeding for a spouse's allowance shall be an estate proceeding governed by the
+provisions of Article 2 of Chapter 28 28A of the General Statutes."
+SECTION 47.2.(b) This section becomes effective February 1, 2027, and applies to
+petitions filed on or after that date.
+SECTION 47.3.(a) G.S. 30-17(e) reads as rewritten:
+"(e) A proceeding for a child's allowance shall be an estate proceeding governed by the
+provisions of Article 2 of Chapter 28 28A of the General Statutes."
+SECTION 47.3.(b) This section becomes effective February 1, 2027, and applies to
+petitions filed on or after that date.
+SECTION 47.4.(a) G.S. 36C-6-606 reads as rewritten:
+"§ 36C-6-606. Revocation of provisions in revocable trust by divorce or annulment; revival.
+…
+(b) This section shall not apply to a revocable trust if any of the following occur:
+(1) The settlor executes a subsequent valid amendment to the revocable trust,
+trust, which makes express reference to the revocable trust, such as by date of
+the revocable trust, and which modifies the revocable trust.
+(2) The settlor remarries the former spouse prior to the settlor's death, unless the
+remarriage is subsequently dissolved by absolute divorce or annulment.
+(c) As used in this section, the term "former spouse" includes a purported former spouse."
+SECTION 47.4.(b) This section becomes effective February 1, 2027.
+ADD TRIAL COURT ADMINISTRATOR AND STAFF TO DEFINITION OF COURT
+OFFICER
+SECTION 48.(a) G.S. 14-16.10 reads as rewritten:
+"§ 14-16.10. Definitions.
+The following definitions apply in this Article:
+(1) Court officer. – Magistrate, clerk of superior court, acting clerk, assistant or
+deputy clerk, judge, or justice of the General Court of Justice; district attorney,
+assistant district attorney, or any other attorney designated by the district
+attorney to act for the State or on behalf of the district attorney; public
+defender or assistant defender; court reporter; juvenile court counselor as
+defined in G.S. 7B-1501(18a); any attorney or other individual employed by,
+contracted by, or acting on behalf of a county department of social services,
+as defined in G.S. 108A-24; trial court administrator or judicial support staff
+as defined in G.S. 9-7.1; any attorney or other individual appointed pursuant
+to G.S. 7B-601 or G.S. 7B-1108 or employed by the Guardian ad Litem
+Services Division of the Administrative Office of the Courts.
+(2) Executive officer. – A person named in G.S. 147-3(c).
+(3) Legislative officer. – A person named in G.S. 147-2(1), (2), or (3).
+(4) Local elected officer. – An elected officer of a political subdivision of this
+State."
+SECTION 48.(b) This section becomes effective March 1, 2027, and applies to
+offenses committed on or after that date.
+AMEND PROCEDURE FOR CERTAIN CONTINUANCES IN CIVIL ACTIONS AND
+QUASI-JUDICIAL HEARINGS
+SECTION 49.(a) G.S. 1A-1, Rule 40 of the Rules of Civil Procedure, reads as
+rewritten:
+House Bill 308-Ratified Page 29
+
+"Rule 40. Assignment of cases for trial; continuances.
+(a) The senior resident superior court judge of any superior court district or set of districts
+as defined in G.S. 7A-41.1 may provide by rule for the calendaring of actions for trial in the
+superior court division of the various counties within that senior resident's district or set of
+districts. Calendaring of actions for trial in the district court shall be in accordance with
+G.S. 7A-146. Precedence shall be given to actions entitled thereto by any statute of this State.
+(b) No Except as provided in subdivision (2) of this subsection, no continuance shall be
+granted except upon application to the court. A continuance may be granted only for good cause
+shown and upon such terms and conditions as justice may require. Good cause for granting a
+continuance shall include those instances when a party to the proceeding, a witness, or counsel
+of record has an obligation of service to the State of North Carolina. A continuance requested to
+permit a party to the proceeding, a witness, or counsel of record to fulfill an obligation of service
+by carrying out any duties as a member of the General Assembly, or service on the Rules Review
+Commission or any other board, commission, or authority as an appointee of the Governor, the
+Lieutenant Governor, or the General Assembly, must shall be granted. All of the following apply
+to a continuance required to be granted under this subsection:
+(1) The requirement to grant the continuance applies to all of the following:
+a. A trial, a hearing on a motion, or any other hearing in a civil action or
+special proceeding.
+b. A quasi-judicial hearing.
+c. A deposition taken in a proceeding described in sub-subdivision a. or
+b. of this subdivision.
+d. A mediated settlement or other mediation that is ordered by a court or
+required by law in a proceeding described in sub-subdivision a. or b.
+of this subdivision.
+(2) The court, or the body or officer conducting a quasi-judicial hearing, shall
+grant the continuance. The party who noticed a deposition shall reschedule the
+deposition, and the mediator shall reschedule a mediation.
+(3) Notwithstanding Rule 7(b), written notice shall satisfy the requirement of an
+application for continuance, and no motion is required. The notice shall
+identify the person who has the obligation of service, describe the obligation,
+and state the dates on which the obligation conflicts with the trial, hearing,
+deposition, or mediation. The notice shall be served on all parties to the
+proceeding and filed with or delivered to:
+a. The court, for a trial or hearing in a civil action or special proceeding.
+b. The body or officer conducting the hearing, for a quasi-judicial
+hearing.
+c. The party who noticed the deposition, for a deposition.
+d. The mediator, for a mediation.
+(c) For purposes of this rule, the term "quasi-judicial hearing" means an evidentiary
+hearing in which the legal rights, duties, or privileges of a specific party are determined. The
+hearing may be conducted by any agency, board, commission, officer, or other body of the State
+or of a county, city, local board of education, or other political subdivision of the State, or by an
+administrative law judge. The term includes a contested case under Article 3 or 3A of Chapter
+150B of the General Statutes and an evidentiary hearing for a quasi-judicial decision under
+G.S. 160D-406."
+SECTION 49.(b) G.S. 150B-33 is amended by adding a new subsection to read:
+"(a1) An administrative law judge shall grant any continuance required by G.S. 1A-1, Rule
+40(b)."
+SECTION 49.(c) G.S. 150B-40 is amended by adding a new subsection to read:
+"(c1) The presiding officer shall grant any continuance required by G.S. 1A-1, Rule 40(b)."
+Page 30 House Bill 308-Ratified
+
+SECTION 49.(d) G.S. 160D-406 is amended by adding a new subsection to read:
+"(d1) Continuances. – The board shall grant any continuance required by G.S. 1A-1, Rule
+40(b)."
+SECTION 49.(e) This section becomes effective July 1, 2027, and applies to
+continuances requested on or after that date.
+AMEND EFFECTIVE DATE FOR COURT COST INCREASE
+SECTION 50.(a) Section 16.21(c) of S.L. 2026-41 reads as rewritten:
+"SECTION 16.21.(c) This section becomes effective December 1, 2026, and applies to costs
+assessed in cases filed or commenced on or after that date."
+SECTION 50.(b) Section 16.23(d) of S.L. 2026-41 reads as rewritten:
+"SECTION 16.23.(d) This section becomes effective December 1, 2026, and applies to costs
+assessed in cases filed or commenced on or after that date."
+SECTION 50.(c) Section 2.38 of S.L. 2026-65 is renumbered as Section 2.38(a).
+SECTION 50.(d) S.L. 2026-65 is amended by adding a new section to read:
+"SECTION 2.38.(b) This section becomes effective December 1, 2026, and applies to costs
+assessed in cases filed or commenced on or after that date."
+REINSTATE SUPERIOR COURT DISTRICTS
+SECTION 51. Section 2D.5 of S.L. 2024-57 is repealed.
+CRIMINAL SAVINGS CLAUSE
+SECTION 52. Prosecutions for offenses committed before the effective date of this
+act are not abated or affected by this act, and the statutes that would be applicable but for this act
+remain applicable to those prosecutions.
+EFFECTIVE DATE
+SECTION 53. Except as otherwise provided, this act is effective when it becomes
+law.
+In the General Assembly read three times and ratified this the 18th day of December,
+2026.
+s/ Phil Berger
+President Pro Tempore of the Senate
+s/ Donna McDowell White
+Presiding Officer of the House of Representatives
+_____________________________________
+Josh Stein
+Governor
+Approved __________.m. this ______________ day of ___________________, 2026
+House Bill 308-Ratified Page 31
