@@ -18,6 +18,48 @@
   ],
   "actions": [
     {
+      "description": "Ch. SL 2026-66",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:28:30Z"
+      }
+    },
+    {
+      "description": "Ratified",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:28:30Z"
+      }
+    },
+    {
+      "description": "Ordered Enrolled",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:28:30Z"
+      }
+    },
+    {
+      "description": "Conf Report #2 Adopted",
+      "date": "2026-12-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T10:28:30Z"
+      }
+    },
+    {
       "description": "Conf Report #2 Adopted",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -586,12 +628,38 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Ratified",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S69v5.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SL 2026-66",
+      "links": [
+        {
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S69v6.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
     {
       "note": "Conf Report #2 Adopted PCCS35486-CJ-6",
       "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10427/0/S69-PCCS35486-CJ-6",
+          "media_type": "application/pdf"
+        },
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10422/0/S69-PCCS35486-CJ-6",
           "media_type": "application/pdf"
@@ -603,6 +671,10 @@
     {
       "note": "Conf Report #2 Adopted Conference Report",
       "links": [
+        {
+          "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10427/1/S69-CR-NBC-18204",
+          "media_type": "application/pdf"
+        },
         {
           "url": "https://webservices.ncleg.gov/ViewBillDocument/2025/10422/1/S69-CR-NBC-18205",
           "media_type": "application/pdf"
@@ -734,7 +806,7 @@
     "division_id": "ocd-division/country:us/state:nc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T00:52:09Z",
+    "logs_latest_update": "2026-12-19T10:28:30Z",
     "text_extraction_latest_update": "2026-12-16T00:52:49.117734Z",
     "text_extraction_from_logs_update": "2026-12-16T00:52:09Z"
   }
