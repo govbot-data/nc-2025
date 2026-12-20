@@ -210,6 +210,14 @@
       "organization_id": null
     },
     {
+      "name": "Lowe",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lowe\"}",
+      "organization_id": null
+    },
+    {
       "name": "Mayfield",
       "classification": "cosponsor",
       "entity_type": "person",
