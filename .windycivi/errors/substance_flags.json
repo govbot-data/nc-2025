@@ -1,0 +1,10 @@
+[
+ {
+  "night": "2027-01-02",
+  "state": "nc",
+  "session": "2025",
+  "kind": "unread:amendment_text:only_a_stamp",
+  "flag": "nc amendment_text: 3 of 7 held documents were only the state's placeholder or a stamp (only_a_stamp, 42.9%; flagged above 5%)",
+  "batches": 5
+ }
+]
