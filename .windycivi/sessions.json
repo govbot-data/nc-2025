@@ -182,5 +182,9 @@
   "2025E1": {
     "name": "2026 Extra Session 1",
     "date_folder": "2026-2026"
+  },
+  "2027": {
+    "name": "2027-2028 Session",
+    "date_folder": "2027-2028"
   }
 }
